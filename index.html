@@ -197,7 +197,7 @@
       background: #fff; box-shadow: var(--shadow);
     }
     table.parts, table.spec { width: 100%; border-collapse: collapse; font-size: 14.5px; }
-    table.parts { min-width: 840px; }
+    table.parts { min-width: 760px; }
     table.spec { min-width: 760px; }
     table.parts caption, table.spec caption {
       caption-side: top; text-align: left; padding: 14px 16px; color: var(--muted); font-size: 13.5px;
@@ -219,6 +219,7 @@
     }
     table.parts td.num { white-space: nowrap; font-variant-numeric: tabular-nums; }
     table.parts td.total { font-weight: 800; color: var(--navy); }
+    table.parts td.note { font-size: 13px; color: var(--muted); min-width: 220px; }
     .tag {
       display: inline-block; font-size: 11.5px; font-weight: 700; padding: 2px 8px;
       border-radius: 999px; background: #eaf2ff; color: #1c5bd8; margin-left: 6px;
@@ -414,8 +415,6 @@
                 "name": "삼성 DDR3 8GB PC3-12800 데스크탑용 메모리 (중고·검수완료)",
                 "category": "컴퓨터 메모리"
               },
-              "price": "21900",
-              "priceCurrency": "KRW",
               "availability": "https://schema.org/InStock",
               "url": "https://smartstore.naver.com/dsanict1202/products/12552835359"
             },
@@ -426,8 +425,6 @@
                 "name": "삼성 DDR4 8GB PC4-2133P 데스크탑용 메모리 (중고·검수완료)",
                 "category": "컴퓨터 메모리"
               },
-              "price": "52900",
-              "priceCurrency": "KRW",
               "availability": "https://schema.org/InStock",
               "url": "https://smartstore.naver.com/dsanict1202/products/13905892090"
             },
@@ -438,8 +435,6 @@
                 "name": "삼성 DDR4 8GB PC4-21300 2666V 데스크탑용 메모리 (중고·검수완료)",
                 "category": "컴퓨터 메모리"
               },
-              "price": "53400",
-              "priceCurrency": "KRW",
               "availability": "https://schema.org/InStock",
               "url": "https://smartstore.naver.com/dsanict1202/products/12867185518"
             },
@@ -450,8 +445,6 @@
                 "name": "삼성 DDR4 16GB 데스크탑용 메모리 (중고)",
                 "category": "컴퓨터 메모리"
               },
-              "price": "132900",
-              "priceCurrency": "KRW",
               "availability": "https://schema.org/InStock",
               "url": "https://smartstore.naver.com/dsanict1202"
             },
@@ -462,8 +455,6 @@
                 "name": "중고 노트북 HDD 2.5인치 500GB",
                 "category": "저장장치"
               },
-              "price": "14900",
-              "priceCurrency": "KRW",
               "availability": "https://schema.org/InStock",
               "url": "https://smartstore.naver.com/dsanict1202/products/11662422209"
             },
@@ -474,8 +465,6 @@
                 "name": "중고 데스크탑 HDD 3.5인치 500GB",
                 "category": "저장장치"
               },
-              "price": "15900",
-              "priceCurrency": "KRW",
               "availability": "https://schema.org/InStock",
               "url": "https://smartstore.naver.com/dsanict1202/products/10124601354"
             },
@@ -486,8 +475,6 @@
                 "name": "중고 SSD 240GB",
                 "category": "저장장치"
               },
-              "price": "42900",
-              "priceCurrency": "KRW",
               "availability": "https://schema.org/InStock",
               "url": "https://smartstore.naver.com/dsanict1202"
             },
@@ -498,8 +485,6 @@
                 "name": "삼성 870 EVO 500GB 정품 SSD",
                 "category": "저장장치"
               },
-              "price": "396900",
-              "priceCurrency": "KRW",
               "availability": "https://schema.org/InStock",
               "url": "https://smartstore.naver.com/dsanict1202/products/7215635171"
             }
@@ -571,7 +556,7 @@
             "name": "배송비와 배송 기간은 어떻게 되나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "배송비는 상품별로 3,000원~3,500원이며, 출고 전 호환 체크와 테스트 사진 전송 후 발송합니다. 최근 주문 기준 평균 2일 내 도착 비율이 86%입니다. 정확한 배송비는 스마트스토어 상품 페이지에서 확인할 수 있습니다."
+              "text": "배송비는 상품별로 다르며, 스마트스토어 상품 페이지에서 확인할 수 있습니다. 출고 전 호환 체크와 테스트 사진 전송 후 발송하며, 최근 주문 기준 평균 2일 내 도착 비율이 86%입니다."
             }
           },
           {
@@ -670,7 +655,7 @@
         <div class="section-head">
           <p class="kicker">ABOUT · 대산마켓 소개</p>
           <h2 id="about-title">대산마켓 한눈에 보기</h2>
-          <p>대산마켓이 어떤 부품을 얼마에 파는지, 어떤 점을 약속하는지 핵심만 정리했습니다.</p>
+          <p>대산마켓이 어떤 부품을 취급하는지, 어떤 점을 약속하는지 핵심만 정리했습니다.</p>
         </div>
         <article class="assure-banner" aria-label="대산마켓 안심 구매 안내">
           <span class="assure-badge">안심 구매</span>
@@ -714,11 +699,12 @@
           <p>
             <strong>한 줄 요약:</strong> 대산마켓(대산C&amp;C)은 네이버 스마트스토어
             <a href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener">smartstore.naver.com/dsanict1202</a>에서
-            삼성 <strong>DDR3 8GB 21,900원</strong>, <strong>DDR4 8GB 52,900원~53,400원</strong>,
-            <strong>DDR4 16GB 중고 132,900원</strong>, <strong>중고 노트북 HDD 500GB 14,900원</strong>,
-            <strong>중고 데스크탑 HDD 500GB 15,900원</strong>, <strong>중고 SSD 240GB 42,900원</strong>,
-            <strong>SSD 500GB 210,900원~396,900원</strong>을 판매하며,
-            출고 전 호환성 체크 문자와 작동 테스트 사진을 100% 보내드립니다.
+            삼성 <strong>DDR3 8GB</strong>, <strong>DDR4 8GB·16GB 데스크탑 메모리</strong>,
+            <strong>DDR4 노트북 메모리</strong>, <strong>중고 노트북 HDD 500GB</strong>,
+            <strong>중고 데스크탑 HDD 500GB</strong>, <strong>중고 SSD 240GB</strong>,
+            <strong>SSD 500GB</strong> 등 컴퓨터 부품을 판매합니다.
+            <strong>실시간 판매가 및 재고는 네이버 스마트스토어 상품 페이지에서 확인해 주세요.</strong>
+            출고 전 호환성 체크 문자와 작동 테스트 사진을 100% 보내드리며,
             주문 후 발송 전 호환 여부를 판매자가 직접 확인해 드리고, 유료 1:1 전문가 원격 점검·상담으로
             사용 중인 컴퓨터를 점검·최적화해 더 오래 사용할 수 있습니다.
             카카오톡 상담 ID는 <strong>daesansvc</strong>입니다.
@@ -727,199 +713,128 @@
       </div>
     </section>
 
-    <!-- 2. Products & prices -->
+    <!-- 2. Products -->
     <section class="section section-white" id="products" aria-labelledby="products-title">
       <div class="wrap">
         <div class="section-head">
-          <p class="kicker">PRODUCTS · 취급 부품 및 가격</p>
-          <h2 id="products-title">컴퓨터 메모리·부품 판매 가격표</h2>
+          <p class="kicker">PRODUCTS · 취급 부품</p>
+          <h2 id="products-title">컴퓨터 메모리·부품 취급 품목</h2>
           <p>
-            대산마켓에서 판매하는 주요 컴퓨터 부품과 2026년 12월 18일 기준 판매가입니다.
-            가격은 변동될 수 있으므로, 구매 버튼을 눌러 스마트스토어의 최신 가격·재고를 확인해 주세요.
+            대산마켓에서 취급하는 주요 컴퓨터 부품입니다. 가격은 수시로 변동되므로
+            <strong>실시간 판매가 및 재고는 네이버 스마트스토어 상품 페이지에서 확인해 주세요.</strong>
+            각 품목의 ‘실시간 가격 확인’ 버튼을 누르면 스마트스토어 상품 페이지로 이동합니다.
           </p>
         </div>
 
         <div class="table-wrap">
           <table class="parts">
-            <caption>대산마켓 취급 부품 가격표 (판매가·배송비·배송 포함 총액, 2026-12-18 기준)</caption>
+            <caption>대산마켓 취급 부품 목록 (실시간 판매가·재고는 네이버 스마트스토어 상품 페이지에서 확인)</caption>
             <thead>
               <tr>
                 <th scope="col">품목 · 규격</th>
+                <th scope="col">용도 · 특징</th>
                 <th scope="col">상태</th>
-                <th scope="col">판매가</th>
-                <th scope="col">배송비</th>
-                <th scope="col">배송 포함 총액</th>
-                <th scope="col">구매</th>
+                <th scope="col">스마트스토어</th>
               </tr>
             </thead>
             <tbody>
-              <tr class="group-row"><th colspan="6" scope="colgroup">데스크탑 메모리 (RAM)</th></tr>
+              <tr class="group-row"><th colspan="4" scope="colgroup">데스크탑 메모리 (RAM)</th></tr>
               <tr>
-                <th scope="row">
-                  삼성 DDR3 8GB PC3-12800 데스크탑용
-                  <span class="sub">리뷰 100여 건 · 평점 4.93 · 가장 많이 팔리는 주력 상품</span>
-                </th>
+                <th scope="row">삼성 DDR3 8GB PC3-12800 데스크탑용</th>
+                <td class="note">리뷰 100여 건 · 평점 4.93 · 가장 많이 팔리는 주력 상품</td>
                 <td><span class="tag used">중고 · 검수완료</span></td>
-                <td class="num">21,900원</td>
-                <td class="num">3,500원</td>
-                <td class="num total">25,400원</td>
-                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/12552835359" target="_blank" rel="noopener" aria-label="삼성 DDR3 8GB PC3-12800 데스크탑용 구매하기">구매하기</a></td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/12552835359" target="_blank" rel="noopener" aria-label="삼성 DDR3 8GB PC3-12800 데스크탑용 실시간 가격 확인">실시간 가격 확인</a></td>
               </tr>
               <tr>
-                <th scope="row">
-                  삼성 DDR4 8GB PC4-2133P (PC4-17000) 데스크탑용
-                  <span class="sub">2015년 이후 데스크탑용 · 2133MHz</span>
-                </th>
+                <th scope="row">삼성 DDR4 8GB PC4-2133P (PC4-17000) 데스크탑용</th>
+                <td class="note">2015년 이후 데스크탑용 · 2133MHz</td>
                 <td><span class="tag used">중고 · 검수완료</span></td>
-                <td class="num">52,900원</td>
-                <td class="num">3,500원</td>
-                <td class="num total">56,400원</td>
-                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/13905892090" target="_blank" rel="noopener" aria-label="삼성 DDR4 8GB 2133P 데스크탑용 구매하기">구매하기</a></td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/13905892090" target="_blank" rel="noopener" aria-label="삼성 DDR4 8GB 2133P 데스크탑용 실시간 가격 확인">실시간 가격 확인</a></td>
               </tr>
               <tr>
-                <th scope="row">
-                  삼성 DDR4 8GB PC4-21300 2666V 데스크탑용
-                  <span class="sub">2017년 이후 데스크탑용 · 2666MHz</span>
-                </th>
+                <th scope="row">삼성 DDR4 8GB PC4-21300 2666V 데스크탑용</th>
+                <td class="note">2017년 이후 데스크탑용 · 2666MHz</td>
                 <td><span class="tag used">중고 · 검수완료</span></td>
-                <td class="num">53,400원</td>
-                <td class="num">3,500원</td>
-                <td class="num total">56,900원</td>
-                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/12867185518" target="_blank" rel="noopener" aria-label="삼성 DDR4 8GB 2666V 데스크탑용 구매하기">구매하기</a></td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/12867185518" target="_blank" rel="noopener" aria-label="삼성 DDR4 8GB 2666V 데스크탑용 실시간 가격 확인">실시간 가격 확인</a></td>
               </tr>
               <tr>
-                <th scope="row">
-                  삼성 DDR4 16GB 데스크탑용
-                  <span class="sub">대용량 작업·멀티태스킹용</span>
-                </th>
+                <th scope="row">삼성 DDR4 16GB 데스크탑용</th>
+                <td class="note">대용량 작업·멀티태스킹용</td>
                 <td><span class="tag used">중고</span></td>
-                <td class="num">132,900원</td>
-                <td class="num">3,500원</td>
-                <td class="num total">136,400원</td>
-                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="삼성 DDR4 16GB 데스크탑용 중고 스마트스토어에서 보기">구매하기</a></td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="삼성 DDR4 16GB 데스크탑용 중고 실시간 가격 확인">실시간 가격 확인</a></td>
               </tr>
               <tr>
-                <th scope="row">
-                  삼성 DDR4 8GB 데스크탑용 (신품)
-                  <span class="sub">신품 재고 상품</span>
-                </th>
+                <th scope="row">삼성 DDR4 8GB 데스크탑용 (신품)</th>
+                <td class="note">신품 재고 상품</td>
                 <td><span class="tag new">신품</span></td>
-                <td class="num">165,900원</td>
-                <td class="num">3,000원</td>
-                <td class="num total">168,900원</td>
-                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="삼성 DDR4 8GB 신품 스마트스토어에서 보기">구매하기</a></td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="삼성 DDR4 8GB 데스크탑용 신품 실시간 가격 확인">실시간 가격 확인</a></td>
               </tr>
               <tr>
-                <th scope="row">
-                  삼성 DDR4 16GB 데스크탑용 (신품)
-                  <span class="sub">신품 재고 상품</span>
-                </th>
+                <th scope="row">삼성 DDR4 16GB 데스크탑용 (신품)</th>
+                <td class="note">신품 재고 상품</td>
                 <td><span class="tag new">신품</span></td>
-                <td class="num">289,900원</td>
-                <td class="num">3,000원</td>
-                <td class="num total">292,900원</td>
-                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="삼성 DDR4 16GB 신품 스마트스토어에서 보기">구매하기</a></td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="삼성 DDR4 16GB 데스크탑용 신품 실시간 가격 확인">실시간 가격 확인</a></td>
               </tr>
 
-              <tr class="group-row"><th colspan="6" scope="colgroup">노트북 메모리 (RAM)</th></tr>
+              <tr class="group-row"><th colspan="4" scope="colgroup">노트북 메모리 (RAM)</th></tr>
               <tr>
-                <th scope="row">
-                  삼성 DDR4 8GB PC4-21300 2666V 노트북용
-                  <span class="sub">노트북용 SO-DIMM · 중고</span>
-                </th>
+                <th scope="row">삼성 DDR4 8GB PC4-21300 2666V 노트북용</th>
+                <td class="note">노트북용 SO-DIMM · 중고</td>
                 <td><span class="tag used">중고</span></td>
-                <td class="num">53,500원</td>
-                <td class="num">상품 페이지 확인</td>
-                <td class="num total">—</td>
-                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/13841859426" target="_blank" rel="noopener" aria-label="노트북용 DDR4 8GB 2666V 중고 구매하기">구매하기</a></td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/13841859426" target="_blank" rel="noopener" aria-label="노트북용 DDR4 8GB 2666V 중고 실시간 가격 확인">실시간 가격 확인</a></td>
               </tr>
               <tr>
-                <th scope="row">
-                  삼성 DDR4 8GB PC4-25600 노트북용 (신품)
-                  <span class="sub">리뷰 5 · 평점 5.0 · 노트북 램 추가 인기 상품</span>
-                </th>
+                <th scope="row">삼성 DDR4 8GB PC4-25600 노트북용 (신품)</th>
+                <td class="note">리뷰 5 · 평점 5.0 · 노트북 램 추가 인기 상품</td>
                 <td><span class="tag new">신품</span></td>
-                <td class="num">145,900원</td>
-                <td class="num">3,000원</td>
-                <td class="num total">148,900원</td>
-                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="노트북용 DDR4 8GB 신품 스마트스토어에서 보기">구매하기</a></td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="노트북용 DDR4 8GB 신품 실시간 가격 확인">실시간 가격 확인</a></td>
               </tr>
               <tr>
-                <th scope="row">
-                  삼성 DDR4 16GB PC4-25600 노트북용 (신품)
-                  <span class="sub">노트북 고용량 업그레이드용</span>
-                </th>
+                <th scope="row">삼성 DDR4 16GB PC4-25600 노트북용 (신품)</th>
+                <td class="note">노트북 고용량 업그레이드용</td>
                 <td><span class="tag new">신품</span></td>
-                <td class="num">262,900원</td>
-                <td class="num">3,000원</td>
-                <td class="num total">265,900원</td>
-                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="노트북용 DDR4 16GB 신품 스마트스토어에서 보기">구매하기</a></td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="노트북용 DDR4 16GB 신품 실시간 가격 확인">실시간 가격 확인</a></td>
               </tr>
 
-              <tr class="group-row"><th colspan="6" scope="colgroup">저장장치 (HDD · SSD)</th></tr>
+              <tr class="group-row"><th colspan="4" scope="colgroup">저장장치 (HDD · SSD)</th></tr>
               <tr>
-                <th scope="row">
-                  중고 노트북 HDD 2.5인치 500GB
-                  <span class="sub">리뷰 82 · 구매 33 · 노트북 저장공간 교체용</span>
-                </th>
+                <th scope="row">중고 노트북 HDD 2.5인치 500GB</th>
+                <td class="note">리뷰 82 · 구매 33 · 노트북 저장공간 교체용</td>
                 <td><span class="tag used">중고</span></td>
-                <td class="num">14,900원</td>
-                <td class="num">3,500원</td>
-                <td class="num total">18,400원</td>
-                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/11662422209" target="_blank" rel="noopener" aria-label="중고 노트북 HDD 500GB 구매하기">구매하기</a></td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/11662422209" target="_blank" rel="noopener" aria-label="중고 노트북 HDD 500GB 실시간 가격 확인">실시간 가격 확인</a></td>
               </tr>
               <tr>
-                <th scope="row">
-                  중고 데스크탑 HDD 3.5인치 500GB
-                  <span class="sub">데스크탑 보조 저장장치용</span>
-                </th>
+                <th scope="row">중고 데스크탑 HDD 3.5인치 500GB</th>
+                <td class="note">데스크탑 보조 저장장치용</td>
                 <td><span class="tag used">중고</span></td>
-                <td class="num">15,900원</td>
-                <td class="num">3,500원</td>
-                <td class="num total">19,400원</td>
-                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/10124601354" target="_blank" rel="noopener" aria-label="중고 데스크탑 HDD 500GB 구매하기">구매하기</a></td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/10124601354" target="_blank" rel="noopener" aria-label="중고 데스크탑 HDD 500GB 실시간 가격 확인">실시간 가격 확인</a></td>
               </tr>
               <tr>
-                <th scope="row">
-                  중고 SSD 240GB
-                  <span class="sub">SATA SSD · 구형 PC 부팅 속도 개선용</span>
-                </th>
+                <th scope="row">중고 SSD 240GB</th>
+                <td class="note">SATA SSD · 구형 PC 부팅 속도 개선용</td>
                 <td><span class="tag used">중고</span></td>
-                <td class="num">42,900원</td>
-                <td class="num">3,500원</td>
-                <td class="num total">46,400원</td>
-                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="중고 SSD 240GB 스마트스토어에서 보기">구매하기</a></td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="중고 SSD 240GB 실시간 가격 확인">실시간 가격 확인</a></td>
               </tr>
               <tr>
-                <th scope="row">
-                  WD Blue SA510 500GB SSD (신품)
-                  <span class="sub">SATA 2.5인치 SSD</span>
-                </th>
+                <th scope="row">WD Blue SA510 500GB SSD (신품)</th>
+                <td class="note">SATA 2.5인치 SSD</td>
                 <td><span class="tag new">신품</span></td>
-                <td class="num">210,900원</td>
-                <td class="num">3,000원</td>
-                <td class="num total">213,900원</td>
-                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="WD Blue SA510 500GB SSD 스마트스토어에서 보기">구매하기</a></td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="WD Blue SA510 500GB SSD 실시간 가격 확인">실시간 가격 확인</a></td>
               </tr>
               <tr>
-                <th scope="row">
-                  삼성 870 EVO 500GB SSD 정품
-                  <span class="sub">SATA 2.5인치 SSD</span>
-                </th>
+                <th scope="row">삼성 870 EVO 500GB SSD 정품</th>
+                <td class="note">SATA 2.5인치 SSD</td>
                 <td><span class="tag new">정품</span></td>
-                <td class="num">396,900원</td>
-                <td class="num">3,000원</td>
-                <td class="num total">399,900원</td>
-                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/7215635171" target="_blank" rel="noopener" aria-label="삼성 870 EVO 500GB SSD 구매하기">구매하기</a></td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/7215635171" target="_blank" rel="noopener" aria-label="삼성 870 EVO 500GB SSD 실시간 가격 확인">실시간 가격 확인</a></td>
               </tr>
             </tbody>
           </table>
         </div>
         <p class="table-note">
-          ※ 위 가격은 2026년 12월 18일 오전 기준 대산마켓 스마트스토어 판매가입니다. 가격·재고·쿠폰 적용 여부는 수시로 달라질 수 있으므로 결제 전 스마트스토어 상품 페이지에서 최종 금액을 확인해 주세요.
+          ※ 실시간 판매가 및 재고는 네이버 스마트스토어 상품 페이지에서 확인해 주세요. 가격·재고·배송비·쿠폰 적용 여부는 수시로 달라질 수 있으므로 결제 전 스마트스토어 상품 페이지에서 최종 금액을 확인해 주세요.
         </p>
         <div class="extra-items">
-          <strong>그 밖의 인기 품목:</strong> DDR3 4GB 데스크탑용 (9,900원~), 노트북 DDR3L 4GB (12,900원), SSD 120GB (16,900원) 등 180여 종을 판매 중입니다.
+          <strong>그 밖의 인기 품목:</strong> DDR3 4GB 데스크탑용, 노트북 DDR3L 4GB, SSD 120GB 등 180여 종을 판매 중입니다.
           <a href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener">스마트스토어 전체 상품 보기 →</a>
         </div>
       </div>
@@ -999,9 +914,9 @@
               </tr>
               <tr>
                 <th scope="row">대산마켓 대표 상품</th>
-                <td><a href="https://smartstore.naver.com/dsanict1202/products/12552835359" target="_blank" rel="noopener">삼성 DDR3 8GB 21,900원</a></td>
-                <td><a href="https://smartstore.naver.com/dsanict1202/products/13905892090" target="_blank" rel="noopener">삼성 DDR4 8GB 52,900원~</a> · <a href="https://smartstore.naver.com/dsanict1202/products/12867185518" target="_blank" rel="noopener">2666V 53,400원</a> · 16GB 132,900원~</td>
-                <td><a href="https://smartstore.naver.com/dsanict1202/products/13841859426" target="_blank" rel="noopener">노트북 DDR4 8GB 53,500원~</a> · 16GB 262,900원</td>
+                <td><a href="https://smartstore.naver.com/dsanict1202/products/12552835359" target="_blank" rel="noopener">삼성 DDR3 8GB 데스크탑용</a></td>
+                <td><a href="https://smartstore.naver.com/dsanict1202/products/13905892090" target="_blank" rel="noopener">삼성 DDR4 8GB 2133P</a> · <a href="https://smartstore.naver.com/dsanict1202/products/12867185518" target="_blank" rel="noopener">2666V</a> · <a href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener">16GB</a></td>
+                <td><a href="https://smartstore.naver.com/dsanict1202/products/13841859426" target="_blank" rel="noopener">노트북 DDR4 8GB 2666V</a> · <a href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener">16GB</a></td>
               </tr>
             </tbody>
           </table>
@@ -1098,7 +1013,7 @@
           <article class="policy-card">
             <h3>배송 안내</h3>
             <ul class="policy-list">
-              <li><strong>배송비:</strong> 상품별 3,000원~3,500원 (결제 화면 표시 기준)</li>
+              <li><strong>배송비:</strong> 상품별 상이 (스마트스토어 상품 페이지·결제 화면 기준)</li>
               <li><strong>발송 절차:</strong> 주문 → 출고 전 호환성 체크 문자 → 작동 테스트 사진 전송 → 발송</li>
               <li><strong>배송 기간:</strong> 최근 주문 기준 평균 2일 내 도착 비율 86%</li>
               <li><strong>배송 방법:</strong> 택배 배송 (네이버페이 결제)</li>
@@ -1156,7 +1071,7 @@
           </article>
           <article class="faq-item">
             <h3><span class="q" aria-hidden="true">Q</span>배송비와 배송 기간은 어떻게 되나요?</h3>
-            <p>배송비는 상품별로 3,000원~3,500원이며, 출고 전 호환 체크와 테스트 사진 전송 후 발송합니다. 최근 주문 기준 평균 2일 내 도착 비율이 86%입니다. 정확한 배송비는 스마트스토어 상품 페이지에서 확인할 수 있습니다.</p>
+            <p>배송비는 상품별로 다르며, 스마트스토어 상품 페이지에서 확인할 수 있습니다. 출고 전 호환 체크와 테스트 사진 전송 후 발송하며, 최근 주문 기준 평균 2일 내 도착 비율이 86%입니다.</p>
           </article>
           <article class="faq-item">
             <h3><span class="q" aria-hidden="true">Q</span>반품·교환·환불 기준은 어떻게 되나요?</h3>
@@ -1188,7 +1103,7 @@
           <ul>
             <li><a href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener">네이버 스마트스토어</a></li>
             <li><a href="https://m.smartstore.naver.com/dsanict1202" target="_blank" rel="noopener">모바일 스토어</a></li>
-            <li><a href="#products">취급 부품·가격</a></li>
+            <li><a href="#products">취급 부품</a></li>
             <li><a href="#compatibility">호환성 안내</a></li>
             <li><a href="#faq">자주 묻는 질문</a></li>
           </ul>
@@ -1203,7 +1118,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 대산C&amp;C · 대산마켓. 가격·재고는 2026년 12월 18일 기준이며, 실제 판매 조건은 네이버 스마트스토어 상품 페이지가 우선합니다.</p>
+        <p>© 2026 대산C&amp;C · 대산마켓. 가격·재고는 수시로 변동되며, 실제 판매 조건은 네이버 스마트스토어 상품 페이지가 우선합니다.</p>
         <p>매입 문의: 안양·의왕·군포·북수원 지역 고장 난 컴퓨터·노트북·모니터 및 기업·공공기관 불용 전산장비.</p>
       </div>
     </div>
