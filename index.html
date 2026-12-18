@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 운영 도메인: GitHub Pages (https://dsanict-pixel.github.io/)
+       반영 위치: canonical, og:url, og:image, twitter:image, JSON-LD의 url/@id, robots.txt의 Sitemap, sitemap.xml의 loc -->
+  <title>대산마켓 | 컴퓨터 메모리(DDR3·DDR4)·노트북 램·HDD·SSD 전문 — 대산C&amp;C</title>
+  <meta name="description" content="대산마켓(대산C&amp;C)은 삼성 DDR3·DDR4 데스크탑/노트북 메모리와 중고 HDD·SSD를 판매하는 네이버 스마트스토어입니다. 주문 후 발송 전 판매자가 호환 가능 여부를 확인해 드리고, 유료 1:1 전문가 원격 점검·상담으로 사용 중인 컴퓨터를 점검·최적화해 더 오래 사용할 수 있습니다.">
+  <meta name="keywords" content="대산마켓, 대산C&amp;C, 컴퓨터 메모리, 컴퓨터 부품, DDR3 8GB, DDR4 8GB, DDR4 16GB, 노트북 램, 중고 HDD 500GB, SSD 500GB, 스마트스토어">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="대산C&amp;C 대산마켓">
+  <meta name="theme-color" content="#0b2545">
+  <link rel="canonical" href="https://dsanict-pixel.github.io/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="대산마켓 (대산C&amp;C)">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="대산마켓 | 컴퓨터 메모리·컴퓨터 부품 전문 (DDR3·DDR4·HDD·SSD)">
+  <meta property="og:description" content="삼성 DDR3·DDR4 데스크탑/노트북 메모리와 중고 HDD·SSD를 판매하는 네이버 스마트스토어 대산마켓. 출고 전 호환성 체크 문자와 작동 테스트 사진을 보내 드립니다.">
+  <meta property="og:url" content="https://dsanict-pixel.github.io/">
+  <meta property="og:image" content="https://dsanict-pixel.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="대산마켓 - 컴퓨터 메모리·컴퓨터 부품 전문">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="대산마켓 | 컴퓨터 메모리·컴퓨터 부품 전문">
+  <meta name="twitter:description" content="삼성 DDR3·DDR4 메모리, 중고 HDD·SSD. 출고 전 호환성 체크 문자와 테스트 사진 전송.">
+  <meta name="twitter:image" content="https://dsanict-pixel.github.io/og-image.png">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2545'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='34' font-weight='800' fill='%23ffffff' font-family='sans-serif'%3E%EB%8C%80%3C/text%3E%3C/svg%3E">
+
+  <style>
+    :root {
+      --navy: #0b2545;
+      --navy-2: #123b6d;
+      --blue: #1c5bd8;
+      --blue-dark: #1648ad;
+      --sky: #eaf2ff;
+      --bg: #f5f8fc;
+      --white: #ffffff;
+      --text: #162031;
+      --muted: #5a677b;
+      --line: #e1e8f2;
+      --radius: 16px;
+      --shadow: 0 8px 24px rgba(11, 37, 69, 0.06);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    section[id], [id="reviews"], [id="products"], [id="compatibility"], [id="trust"], [id="shipping"], [id="faq"], [id="about"], [id="top"] { scroll-margin-top: 84px; }
+    body {
+      margin: 0;
+      font-family: "Pretendard", "Noto Sans KR", -apple-system, BlinkMacSystemFont,
+        "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.65;
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #7fb0ff; outline-offset: 2px; border-radius: 6px; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    .skip-link {
+      position: absolute; left: -9999px; top: 8px; background: #fff; color: var(--navy);
+      padding: 8px 14px; border-radius: 8px; z-index: 100; font-weight: 700;
+    }
+    .skip-link:focus { left: 12px; }
+
+    /* Header */
+    .site-header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(255, 255, 255, 0.95);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(8px);
+    }
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      min-height: 68px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; color: var(--navy); }
+    .brand:hover { text-decoration: none; }
+    .brand-mark {
+      width: 38px; height: 38px; border-radius: 10px; flex: 0 0 38px;
+      background: linear-gradient(135deg, #0b2545, #1c5bd8);
+      color: #fff; display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 18px; letter-spacing: -0.02em;
+    }
+    .brand-text strong { display: block; font-size: 19px; line-height: 1.15; letter-spacing: -0.02em; }
+    .brand-text span { display: block; font-size: 11px; color: var(--muted); letter-spacing: 0.02em; }
+    .main-nav { display: flex; align-items: center; gap: 22px; font-size: 14.5px; font-weight: 600; }
+    .main-nav a { color: var(--text); }
+    .main-nav a:hover { color: var(--blue); text-decoration: none; }
+    .main-nav a.nav-cta {
+      background: var(--blue); color: #fff; padding: 9px 15px; border-radius: 9px;
+      box-shadow: 0 4px 12px rgba(28, 91, 216, 0.25);
+    }
+    .main-nav a.nav-cta:hover { background: var(--blue-dark); }
+
+    /* Hero */
+    .hero {
+      position: relative; overflow: hidden; color: #fff;
+      background:
+        radial-gradient(1100px 480px at 88% -10%, rgba(76, 149, 255, 0.45), transparent 60%),
+        linear-gradient(135deg, #0b2545 0%, #123b6d 55%, #174a86 100%);
+      padding: 68px 0 56px;
+    }
+    .hero::after {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+      background-size: 22px 22px;
+    }
+    .hero .wrap { position: relative; z-index: 1; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700;
+      letter-spacing: 0.04em; color: #cfe2ff; background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.22); padding: 6px 12px; border-radius: 999px;
+    }
+    .hero h1 {
+      font-size: clamp(30px, 4.4vw, 46px); line-height: 1.24; letter-spacing: -0.025em;
+      margin: 18px 0 14px; font-weight: 800;
+    }
+    .hero .lead { max-width: 780px; font-size: 17px; color: #dbe8fb; margin: 0 0 26px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 34px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 14px 22px; border-radius: 12px; font-weight: 700; font-size: 15.5px;
+      text-decoration: none; transition: transform 0.15s ease, box-shadow 0.15s ease;
+      border: 1px solid transparent;
+    }
+    .btn:hover { text-decoration: none; transform: translateY(-1px); }
+    .btn-primary { background: #fff; color: var(--navy); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18); }
+    .btn-primary:hover { color: var(--navy); }
+    .btn-ghost { background: rgba(255, 255, 255, 0.06); color: #fff; border-color: rgba(255, 255, 255, 0.45); }
+    .btn-ghost:hover { color: #fff; background: rgba(255, 255, 255, 0.12); }
+    .trust-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .trust-item {
+      background: rgba(255, 255, 255, 0.09); border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 14px; padding: 14px 16px;
+    }
+    .trust-item strong { display: block; font-size: 15px; color: #fff; margin-bottom: 2px; }
+    .trust-item span { font-size: 12.5px; color: #c5d7f2; }
+
+    /* Sections */
+    .section { padding: 58px 0; }
+    .section-white { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .section-head { margin-bottom: 26px; }
+    .kicker { font-size: 13px; font-weight: 800; color: var(--blue); letter-spacing: 0.06em; margin: 0 0 8px; }
+    .section-head h2 {
+      font-size: clamp(23px, 3vw, 31px); line-height: 1.3; letter-spacing: -0.02em;
+      margin: 0 0 10px; color: var(--navy); font-weight: 800;
+    }
+    .section-head p { color: var(--muted); margin: 0; max-width: 840px; font-size: 15.5px; }
+
+    /* Cards & summary */
+    .info-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card {
+      background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 22px; box-shadow: var(--shadow);
+    }
+    .card h3 { margin: 0 0 10px; font-size: 17px; color: var(--navy); letter-spacing: -0.01em; }
+    .fact-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 14.5px; }
+    .fact-list li { display: flex; gap: 8px; }
+    .fact-list li::before { content: "✓"; color: var(--blue); font-weight: 800; flex: 0 0 auto; }
+    .fact-list li > span { min-width: 0; }
+    .fact-list a { word-break: break-all; }
+    .fact-label { display: block; color: var(--muted); font-size: 13px; line-height: 1.4; }
+    .assure-banner {
+      display: flex; gap: 16px; align-items: flex-start; margin-bottom: 18px; padding: 20px 22px;
+      background: linear-gradient(135deg, #0b2545 0%, #123b6d 60%, #174a86 100%);
+      color: #fff; border-radius: var(--radius); box-shadow: 0 12px 28px rgba(11, 37, 69, 0.18);
+    }
+    .assure-badge {
+      flex: 0 0 auto; background: #fee500; color: #3c1e1e; font-weight: 800; font-size: 13px;
+      padding: 6px 11px; border-radius: 999px; letter-spacing: 0.02em; margin-top: 2px;
+    }
+    .assure-banner p { margin: 0; font-size: 16.5px; line-height: 1.7; color: #e8f1fd; }
+    .assure-banner strong { color: #fff; font-weight: 800; }
+    .assure-banner .accent { color: #ffe869; font-weight: 800; }
+    .key-summary {
+      margin-top: 18px; background: linear-gradient(180deg, #f1f7ff, #eaf2ff);
+      border: 1px solid #cfe0fb; border-left: 5px solid var(--blue); border-radius: 12px;
+      padding: 16px 18px; font-size: 15px; color: #17325a;
+    }
+    .key-summary strong { color: var(--navy); }
+    .key-summary p { margin: 0; }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto; border: 1px solid var(--line); border-radius: 14px;
+      background: #fff; box-shadow: var(--shadow);
+    }
+    table.parts, table.spec { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+    table.parts { min-width: 840px; }
+    table.spec { min-width: 760px; }
+    table.parts caption, table.spec caption {
+      caption-side: top; text-align: left; padding: 14px 16px; color: var(--muted); font-size: 13.5px;
+      border-bottom: 1px solid var(--line);
+    }
+    table.parts th, table.parts td, table.spec th, table.spec td {
+      padding: 13px 14px; text-align: left; vertical-align: middle; border-top: 1px solid var(--line);
+    }
+    table.parts thead th, table.spec thead th {
+      background: #eef4fd; color: #17325a; font-size: 13px; letter-spacing: 0.01em;
+      border-top: 0; white-space: nowrap;
+    }
+    table.parts tbody th[scope="row"] {
+      font-weight: 600; color: var(--text); min-width: 280px; white-space: normal;
+    }
+    table.parts tr.group-row th {
+      background: #f7f9fc; color: var(--navy); font-size: 13.5px; font-weight: 800;
+      letter-spacing: 0.02em; padding: 10px 14px;
+    }
+    table.parts td.num { white-space: nowrap; font-variant-numeric: tabular-nums; }
+    table.parts td.total { font-weight: 800; color: var(--navy); }
+    .tag {
+      display: inline-block; font-size: 11.5px; font-weight: 700; padding: 2px 8px;
+      border-radius: 999px; background: #eaf2ff; color: #1c5bd8; margin-left: 6px;
+      vertical-align: middle; white-space: nowrap;
+    }
+    .tag.used { background: #fff3e0; color: #a85b00; }
+    .tag.new { background: #e6f6ee; color: #0f6b47; }
+    .sub { display: block; font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+    .buy-btn {
+      display: inline-block; background: var(--blue); color: #fff; font-weight: 700;
+      font-size: 13px; padding: 8px 12px; border-radius: 8px; white-space: nowrap;
+    }
+    .buy-btn:hover { background: var(--blue-dark); text-decoration: none; }
+    .table-note { margin: 12px 2px 0; font-size: 13px; color: var(--muted); }
+    .extra-items {
+      margin-top: 16px; background: #fff; border: 1px solid var(--line); border-radius: 12px;
+      padding: 16px 18px; font-size: 14.5px; box-shadow: var(--shadow);
+    }
+    .extra-items strong { color: var(--navy); }
+
+    /* Compatibility */
+    .compat-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 22px; align-items: start; }
+    .steps { counter-reset: step; list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+    .steps li {
+      position: relative; background: #fff; border: 1px solid var(--line); border-radius: 12px;
+      padding: 15px 16px 15px 56px; box-shadow: var(--shadow);
+    }
+    .steps li::before {
+      counter-increment: step; content: counter(step);
+      position: absolute; left: 16px; top: 15px; width: 28px; height: 28px; border-radius: 50%;
+      background: var(--blue); color: #fff; font-weight: 800; font-size: 14px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .steps li > strong { display: block; color: var(--navy); margin-bottom: 3px; font-size: 15.5px; }
+    .steps li p { margin: 0; font-size: 14px; color: var(--muted); }
+    .callout {
+      background: linear-gradient(135deg, #0b2545, #16457e); color: #fff;
+      border-radius: 16px; padding: 24px; box-shadow: var(--shadow);
+    }
+    .callout h3 { margin: 0 0 8px; font-size: 18px; }
+    .callout p { margin: 0 0 12px; color: #d6e4f8; font-size: 14.5px; }
+    .callout ul { margin: 0 0 16px; padding-left: 18px; color: #e3eefc; font-size: 14px; display: grid; gap: 5px; }
+    .callout .kakao {
+      display: inline-block; background: #fee500; color: #3c1e1e; font-weight: 800;
+      padding: 10px 16px; border-radius: 10px; font-size: 14.5px;
+    }
+    .callout .kakao:hover { text-decoration: none; filter: brightness(0.97); }
+    .callout small { display: block; margin-top: 10px; color: #a9c1e2; font-size: 12.5px; }
+    .spec-wrap { margin-top: 20px; }
+    table.spec tbody th[scope="row"] { background: #f7f9fc; color: var(--navy); font-weight: 700; white-space: nowrap; }
+    table.spec td { font-size: 14px; }
+
+    /* Trust features */
+    .feature-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .feature-card {
+      display: flex; gap: 16px; background: #fff; border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow);
+    }
+    .feature-num {
+      flex: 0 0 40px; height: 40px; border-radius: 12px; background: var(--sky);
+      color: var(--blue); display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 16px;
+    }
+    .feature-card h3 { margin: 0 0 6px; font-size: 17px; color: var(--navy); letter-spacing: -0.01em; }
+    .feature-card p { margin: 0; font-size: 14.5px; color: var(--muted); }
+    .reviews { margin-top: 34px; padding-top: 30px; border-top: 1px solid var(--line); }
+    .reviews-head { margin-bottom: 16px; }
+    .reviews-head h3 { margin: 0 0 4px; font-size: clamp(20px, 2.4vw, 24px); color: var(--navy); letter-spacing: -0.02em; }
+    .reviews-head p { margin: 0; color: var(--muted); font-size: 14px; }
+    .review-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .review-card {
+      background: #f8fbff; border: 1px solid #d7e5fa; border-radius: 14px; padding: 20px 22px;
+      box-shadow: var(--shadow);
+    }
+    .review-top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 10px; }
+    .stars { color: #f5a623; font-size: 15px; letter-spacing: 2px; line-height: 1; }
+    .review-meta { font-size: 12.5px; color: var(--muted); }
+    .review-card blockquote {
+      margin: 0 0 10px; padding: 0; font-size: 16px; line-height: 1.6; color: var(--navy);
+      font-weight: 700; letter-spacing: -0.01em;
+    }
+    .review-card blockquote::before { content: "“"; }
+    .review-card blockquote::after { content: "”"; }
+    .review-use { margin: 0; font-size: 13.5px; color: #4a5b72; line-height: 1.6; }
+
+    /* Shipping & refund */
+    .policy-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .policy-card {
+      background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 22px; box-shadow: var(--shadow);
+    }
+    .policy-card h3 { margin: 0 0 12px; font-size: 17.5px; color: var(--navy); }
+    .policy-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 14.5px; }
+    .policy-list li { padding-left: 16px; position: relative; }
+    .policy-list li::before {
+      content: ""; position: absolute; left: 0; top: 9px; width: 6px; height: 6px;
+      border-radius: 50%; background: var(--blue);
+    }
+    .policy-list strong { color: var(--navy); }
+
+    /* FAQ */
+    .faq-list { display: grid; gap: 12px; }
+    .faq-item {
+      background: #fff; border: 1px solid var(--line); border-radius: 14px;
+      padding: 20px 22px; box-shadow: var(--shadow);
+    }
+    .faq-item h3 {
+      margin: 0 0 8px; font-size: 16.5px; color: var(--navy); letter-spacing: -0.01em;
+      display: flex; gap: 10px; align-items: flex-start; line-height: 1.45;
+    }
+    .faq-item h3 .q {
+      flex: 0 0 26px; height: 26px; border-radius: 8px; background: var(--blue); color: #fff;
+      font-size: 14px; font-weight: 800; display: flex; align-items: center; justify-content: center;
+    }
+    .faq-item p { margin: 0 0 0 36px; color: #3c4b60; font-size: 14.5px; }
+    @media (max-width: 680px) {
+      .assure-banner { flex-direction: column; gap: 10px; padding: 18px; }
+      .assure-banner p { font-size: 15.5px; }
+    }
+
+    /* Footer */
+    .site-footer { background: #081a33; color: #b9c9df; padding: 44px 0 30px; font-size: 14px; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; margin-bottom: 28px; }
+    .site-footer h3 { color: #fff; font-size: 15px; margin: 0 0 10px; }
+    .site-footer p { margin: 0 0 8px; }
+    .site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+    .site-footer a { color: #dce8f8; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.12); padding-top: 18px;
+      font-size: 12.5px; color: #8fa3be;
+    }
+    .footer-bottom p { margin: 0 0 6px; }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .main-nav a:not(.nav-cta) { display: none; }
+      .info-grid { grid-template-columns: 1fr 1fr; }
+      .compat-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 680px) {
+      .trust-strip { grid-template-columns: 1fr 1fr; }
+      .info-grid, .feature-grid, .policy-grid, .review-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .hero { padding: 48px 0 40px; }
+      .section { padding: 44px 0; }
+      .faq-item p { margin-left: 0; padding-top: 2px; }
+      .feature-card { flex-direction: column; gap: 12px; }
+      .brand-text span { display: none; }
+    }
+  </style>
+
+  <!-- 구조화 데이터: Organization(OnlineStore) + WebSite + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["Organization", "OnlineStore"],
+        "@id": "https://dsanict-pixel.github.io/#organization",
+        "name": "대산마켓",
+        "alternateName": ["대산C&C", "대산마켓 (대산C&C)"],
+        "url": "https://dsanict-pixel.github.io/",
+        "description": "대산마켓은 대산C&C가 운영하는 네이버 스마트스토어로, 삼성 DDR3·DDR4 데스크탑/노트북 메모리와 중고 HDD·SSD 등 컴퓨터 부품을 판매합니다. 컴퓨터에 익숙하지 않은 분들도 주문 후 발송 전 판매자가 호환 가능 여부를 확인해 드리며, 유료 1:1 전문가 원격 점검·상담 서비스로 사용 중인 컴퓨터를 점검·최적화해 더 오래 사용할 수 있습니다.",
+        "image": "https://dsanict-pixel.github.io/og-image.png",
+        "sameAs": [
+          "https://smartstore.naver.com/dsanict1202",
+          "https://m.smartstore.naver.com/dsanict1202",
+          "https://ssunglass.tistory.com",
+          "https://www.instagram.com/daesansvc/",
+          "https://www.youtube.com/@geeksstudio-o1n"
+        ],
+        "areaServed": {
+          "@type": "Country",
+          "name": "대한민국"
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "availableLanguage": "ko",
+            "description": "카카오톡 ID daesansvc (구매 전 호환 상담·주문 문의·매입 문의)"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "대산마켓 취급 컴퓨터 부품",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "삼성 DDR3 8GB PC3-12800 데스크탑용 메모리 (중고·검수완료)",
+                "category": "컴퓨터 메모리"
+              },
+              "price": "21900",
+              "priceCurrency": "KRW",
+              "availability": "https://schema.org/InStock",
+              "url": "https://smartstore.naver.com/dsanict1202/products/12552835359"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "삼성 DDR4 8GB PC4-2133P 데스크탑용 메모리 (중고·검수완료)",
+                "category": "컴퓨터 메모리"
+              },
+              "price": "52900",
+              "priceCurrency": "KRW",
+              "availability": "https://schema.org/InStock",
+              "url": "https://smartstore.naver.com/dsanict1202/products/13905892090"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "삼성 DDR4 8GB PC4-21300 2666V 데스크탑용 메모리 (중고·검수완료)",
+                "category": "컴퓨터 메모리"
+              },
+              "price": "53400",
+              "priceCurrency": "KRW",
+              "availability": "https://schema.org/InStock",
+              "url": "https://smartstore.naver.com/dsanict1202/products/12867185518"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "삼성 DDR4 16GB 데스크탑용 메모리 (중고)",
+                "category": "컴퓨터 메모리"
+              },
+              "price": "132900",
+              "priceCurrency": "KRW",
+              "availability": "https://schema.org/InStock",
+              "url": "https://smartstore.naver.com/dsanict1202"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "중고 노트북 HDD 2.5인치 500GB",
+                "category": "저장장치"
+              },
+              "price": "14900",
+              "priceCurrency": "KRW",
+              "availability": "https://schema.org/InStock",
+              "url": "https://smartstore.naver.com/dsanict1202/products/11662422209"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "중고 데스크탑 HDD 3.5인치 500GB",
+                "category": "저장장치"
+              },
+              "price": "15900",
+              "priceCurrency": "KRW",
+              "availability": "https://schema.org/InStock",
+              "url": "https://smartstore.naver.com/dsanict1202/products/10124601354"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "중고 SSD 240GB",
+                "category": "저장장치"
+              },
+              "price": "42900",
+              "priceCurrency": "KRW",
+              "availability": "https://schema.org/InStock",
+              "url": "https://smartstore.naver.com/dsanict1202"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "삼성 870 EVO 500GB 정품 SSD",
+                "category": "저장장치"
+              },
+              "price": "396900",
+              "priceCurrency": "KRW",
+              "availability": "https://schema.org/InStock",
+              "url": "https://smartstore.naver.com/dsanict1202/products/7215635171"
+            }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dsanict-pixel.github.io/#website",
+        "url": "https://dsanict-pixel.github.io/",
+        "name": "대산마켓 공식 안내 페이지",
+        "inLanguage": "ko-KR",
+        "publisher": { "@id": "https://dsanict-pixel.github.io/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://dsanict-pixel.github.io/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "대산마켓은 어떤 가게인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "대산마켓은 대산C&C가 운영하는 네이버 스마트스토어(https://smartstore.naver.com/dsanict1202)로, 삼성 DDR3·DDR4 데스크탑/노트북 메모리와 중고 HDD·SSD 등 컴퓨터 부품을 판매합니다. 출고 전 호환성 체크 문자와 작동 테스트 사진 전송으로 호환 문제를 줄여 드립니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "컴퓨터 메모리(램)는 DDR3와 DDR4 중 무엇을 사야 하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "사용 중인 PC가 지원하는 세대에 맞춰야 합니다. 메인보드가 DDR3를 지원하면 DDR3(PC3), DDR4를 지원하면 DDR4(PC4)를 선택해야 하며, 두 규격은 홈 위치가 달라 서로 호환되지 않습니다. Windows 작업 관리자 → 성능 → 메모리에서 DDR 세대와 속도를 확인하거나, PC·노트북 모델명을 카카오톡 daesansvc로 보내 주시면 무료로 확인해 드립니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "데스크탑용과 노트북용 메모리는 어떻게 다른가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "데스크탑용은 긴 DIMM, 노트북용은 짧은 SO-DIMM 규격으로 크기와 핀 모양이 달라 서로 호환되지 않습니다. 구매 전 꼭 사용 기기에 맞는 규격을 선택해 주세요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "DDR4 2133P와 2666V는 어떤 차이가 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "둘 다 데스크탑용 DDR4 메모리입니다. 2133P(PC4-17000)는 2133MHz, 2666V(PC4-21300)는 2666MHz 규격으로 2666V가 더 빠릅니다. 메인보드가 지원하는 속도에 맞춰 동작하므로 둘 다 DDR4를 지원하는 PC라면 사용할 수 있으며, 정확한 호환 여부는 메인보드·CPU 모델로 확인하는 것이 가장 정확합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "중고 메모리·하드디스크를 사도 괜찮을까요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "대산마켓의 중고 부품은 출고 전 호환성 체크와 작동 테스트를 거치고, 테스트 사진을 보내드린 뒤 발송합니다. DDR3 8GB 12800 상품은 리뷰 100여 건·평점 4.93을 받고 있습니다. 수령 후 7일 이내 불량·오배송은 교환·환불을 도와드립니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "내 PC와 호환이 되는지 어떻게 확인하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Windows 작업 관리자(Ctrl+Shift+Esc) → 성능 → 메모리에서 DDR3/DDR4 세대, 속도(MHz), 폼 팩터(DIMM/SO-DIMM)를 확인할 수 있습니다. 모르겠으면 PC·노트북 모델명 또는 화면 사진을 카카오톡 daesansvc(또는 스마트스토어 톡톡)로 보내 주시면 무료로 호환 여부를 확인해 드립니다. 주문 후에도 출고 전 호환 체크 문자를 보내드립니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "배송비와 배송 기간은 어떻게 되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "배송비는 상품별로 3,000원~3,500원이며, 출고 전 호환 체크와 테스트 사진 전송 후 발송합니다. 최근 주문 기준 평균 2일 내 도착 비율이 86%입니다. 정확한 배송비는 스마트스토어 상품 페이지에서 확인할 수 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "반품·교환·환불 기준은 어떻게 되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "수령 후 7일 이내에 신청할 수 있습니다. 단순 변심은 왕복 배송비가 구매자 부담이고, 상품 불량·오배송은 판매자 부담입니다. 사용 흔적 등으로 상품 가치가 훼손된 경우 제한될 수 있으며, 자세한 기준은 스마트스토어 상품 페이지의 배송·교환·반품 안내를 따릅니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "원격점검은 무료인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "구매 전 호환 상담은 무료입니다. 구매 후 장착·인식·설정 등 막히는 부분은 유료 1:1 전문가 원격점검으로 하나부터 열까지 도와드립니다. 카카오톡 daesansvc로 문의해 주세요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "고장 난 컴퓨터·노트북·모니터도 처리할 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "네. 대산C&C가 안양·의왕·군포·북수원 지역에서 고장 난 컴퓨터·노트북·모니터와 기업·공공기관 불용 전산장비를 매입합니다. 자세한 내용은 매입 블로그(https://ssunglass.tistory.com) 또는 카카오톡 daesansvc로 문의해 주세요."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 바로가기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="대산마켓 홈으로">
+        <span class="brand-mark" aria-hidden="true">대</span>
+        <span class="brand-text">
+          <strong>대산마켓</strong>
+          <span>DAESAN MARKET · 대산C&amp;C</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="#products">취급 부품</a>
+        <a href="#compatibility">호환성 안내</a>
+        <a href="#reviews">고객 후기</a>
+        <a href="#shipping">배송·환불</a>
+        <a href="#faq">자주 묻는 질문</a>
+        <a class="nav-cta" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener">스마트스토어 바로가기</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap">
+        <span class="eyebrow">네이버 스마트스토어 공식 안내 페이지 · 대산C&amp;C</span>
+        <h1 id="hero-title">컴퓨터 메모리·컴퓨터 부품,<br>대산마켓에서 호환성 확인하고 구매하세요</h1>
+        <p class="lead">
+          대산마켓은 대산C&amp;C가 운영하는 네이버 스마트스토어(<a href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline;">smartstore.naver.com/dsanict1202</a>)로,
+          삼성 DDR3·DDR4 데스크탑/노트북 메모리와 중고 HDD·SSD를 판매합니다.
+          주문 후 출고 전 <strong>호환성 체크 문자</strong>와 <strong>작동 테스트 사진</strong>을 보내 드리고,
+          장착이 막히면 <strong>유료 1:1 전문가 원격점검</strong>으로 도와드립니다.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener">대산마켓 스마트스토어에서 구매하기</a>
+          <a class="btn btn-ghost" href="#compatibility">내 PC 호환성 확인 방법 보기</a>
+        </div>
+        <div class="trust-strip" aria-label="대산마켓 핵심 강점">
+          <div class="trust-item">
+            <strong>출고 전 호환성 체크 문자</strong>
+            <span>주문 후 사용 기기와 램 규격을 한 번 더 확인</span>
+          </div>
+          <div class="trust-item">
+            <strong>발송 전 테스트 사진 100%</strong>
+            <span>실제 장착·작동 테스트 후 사진 전송</span>
+          </div>
+          <div class="trust-item">
+            <strong>평균 2일 내 도착 86%</strong>
+            <span>최근 주문 기준 · 검수 후 순차 발송</span>
+          </div>
+          <div class="trust-item">
+            <strong>리뷰 100여 건 · 평점 4.93</strong>
+            <span>DDR3 8GB 12800 상품 기준</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Summary -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">ABOUT · 대산마켓 소개</p>
+          <h2 id="about-title">대산마켓 한눈에 보기</h2>
+          <p>대산마켓이 어떤 부품을 얼마에 파는지, 어떤 점을 약속하는지 핵심만 정리했습니다.</p>
+        </div>
+        <article class="assure-banner" aria-label="대산마켓 안심 구매 안내">
+          <span class="assure-badge">안심 구매</span>
+          <p>
+            <strong>컴퓨터가 익숙하지 않아도 괜찮습니다.</strong> 주문 후 발송 전에 판매자가
+            <strong>호환 가능 여부를 직접 확인</strong>해 드려 안심하고 구매할 수 있고,
+            대산마켓만의 <span class="accent">유료 1:1 전문가 원격 점검·상담 서비스</span>로
+            지금 사용 중인 컴퓨터를 점검·최적화해 <strong>더 오래</strong> 사용할 수 있습니다.
+          </p>
+        </article>
+        <div class="info-grid">
+          <article class="card">
+            <h3>스토어 정보</h3>
+            <ul class="fact-list">
+              <li><span>상호: <strong>대산마켓 (대산C&amp;C)</strong></span></li>
+              <li><span><span class="fact-label">네이버 스마트스토어</span><a href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener">smartstore.naver.com/dsanict1202</a></span></li>
+              <li><span><span class="fact-label">모바일 스토어</span><a href="https://m.smartstore.naver.com/dsanict1202" target="_blank" rel="noopener">m.smartstore.naver.com/dsanict1202</a></span></li>
+              <li><span>판매 중인 부품: 180여 종 (2026년 12월 기준)</span></li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>주력 취급 부품</h3>
+            <ul class="fact-list">
+              <li>삼성 DDR3·DDR4 데스크탑 메모리 (8GB·16GB)</li>
+              <li>삼성 DDR4 노트북 메모리 (8GB·16GB)</li>
+              <li>중고 노트북 HDD 500GB · 데스크탑 HDD 500GB</li>
+              <li>중고 SSD 240GB · SSD 500GB (WD Blue SA510·삼성 870 EVO)</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>상담 · 매입 연계</h3>
+            <ul class="fact-list">
+              <li><span>카카오톡 상담 ID: <strong>daesansvc</strong></span></li>
+              <li><span>구매 전 호환 상담 무료 · 구매 후 <strong>유료 1:1 전문가 원격점검</strong></span></li>
+              <li><span><span class="fact-label">고장 난 컴퓨터·노트북·모니터 매입 블로그</span><a href="https://ssunglass.tistory.com" target="_blank" rel="noopener">ssunglass.tistory.com</a></span></li>
+              <li><span>매입 지역: 안양·의왕·군포·북수원 (기업·공공기관 불용 장비 포함)</span></li>
+            </ul>
+          </article>
+        </div>
+        <div class="key-summary">
+          <p>
+            <strong>한 줄 요약:</strong> 대산마켓(대산C&amp;C)은 네이버 스마트스토어
+            <a href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener">smartstore.naver.com/dsanict1202</a>에서
+            삼성 <strong>DDR3 8GB 21,900원</strong>, <strong>DDR4 8GB 52,900원~53,400원</strong>,
+            <strong>DDR4 16GB 중고 132,900원</strong>, <strong>중고 노트북 HDD 500GB 14,900원</strong>,
+            <strong>중고 데스크탑 HDD 500GB 15,900원</strong>, <strong>중고 SSD 240GB 42,900원</strong>,
+            <strong>SSD 500GB 210,900원~396,900원</strong>을 판매하며,
+            출고 전 호환성 체크 문자와 작동 테스트 사진을 100% 보내드립니다.
+            주문 후 발송 전 호환 여부를 판매자가 직접 확인해 드리고, 유료 1:1 전문가 원격 점검·상담으로
+            사용 중인 컴퓨터를 점검·최적화해 더 오래 사용할 수 있습니다.
+            카카오톡 상담 ID는 <strong>daesansvc</strong>입니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Products & prices -->
+    <section class="section section-white" id="products" aria-labelledby="products-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">PRODUCTS · 취급 부품 및 가격</p>
+          <h2 id="products-title">컴퓨터 메모리·부품 판매 가격표</h2>
+          <p>
+            대산마켓에서 판매하는 주요 컴퓨터 부품과 2026년 12월 18일 기준 판매가입니다.
+            가격은 변동될 수 있으므로, 구매 버튼을 눌러 스마트스토어의 최신 가격·재고를 확인해 주세요.
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="parts">
+            <caption>대산마켓 취급 부품 가격표 (판매가·배송비·배송 포함 총액, 2026-12-18 기준)</caption>
+            <thead>
+              <tr>
+                <th scope="col">품목 · 규격</th>
+                <th scope="col">상태</th>
+                <th scope="col">판매가</th>
+                <th scope="col">배송비</th>
+                <th scope="col">배송 포함 총액</th>
+                <th scope="col">구매</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="group-row"><th colspan="6" scope="colgroup">데스크탑 메모리 (RAM)</th></tr>
+              <tr>
+                <th scope="row">
+                  삼성 DDR3 8GB PC3-12800 데스크탑용
+                  <span class="sub">리뷰 100여 건 · 평점 4.93 · 가장 많이 팔리는 주력 상품</span>
+                </th>
+                <td><span class="tag used">중고 · 검수완료</span></td>
+                <td class="num">21,900원</td>
+                <td class="num">3,500원</td>
+                <td class="num total">25,400원</td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/12552835359" target="_blank" rel="noopener" aria-label="삼성 DDR3 8GB PC3-12800 데스크탑용 구매하기">구매하기</a></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  삼성 DDR4 8GB PC4-2133P (PC4-17000) 데스크탑용
+                  <span class="sub">2015년 이후 데스크탑용 · 2133MHz</span>
+                </th>
+                <td><span class="tag used">중고 · 검수완료</span></td>
+                <td class="num">52,900원</td>
+                <td class="num">3,500원</td>
+                <td class="num total">56,400원</td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/13905892090" target="_blank" rel="noopener" aria-label="삼성 DDR4 8GB 2133P 데스크탑용 구매하기">구매하기</a></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  삼성 DDR4 8GB PC4-21300 2666V 데스크탑용
+                  <span class="sub">2017년 이후 데스크탑용 · 2666MHz</span>
+                </th>
+                <td><span class="tag used">중고 · 검수완료</span></td>
+                <td class="num">53,400원</td>
+                <td class="num">3,500원</td>
+                <td class="num total">56,900원</td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/12867185518" target="_blank" rel="noopener" aria-label="삼성 DDR4 8GB 2666V 데스크탑용 구매하기">구매하기</a></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  삼성 DDR4 16GB 데스크탑용
+                  <span class="sub">대용량 작업·멀티태스킹용</span>
+                </th>
+                <td><span class="tag used">중고</span></td>
+                <td class="num">132,900원</td>
+                <td class="num">3,500원</td>
+                <td class="num total">136,400원</td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="삼성 DDR4 16GB 데스크탑용 중고 스마트스토어에서 보기">구매하기</a></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  삼성 DDR4 8GB 데스크탑용 (신품)
+                  <span class="sub">신품 재고 상품</span>
+                </th>
+                <td><span class="tag new">신품</span></td>
+                <td class="num">165,900원</td>
+                <td class="num">3,000원</td>
+                <td class="num total">168,900원</td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="삼성 DDR4 8GB 신품 스마트스토어에서 보기">구매하기</a></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  삼성 DDR4 16GB 데스크탑용 (신품)
+                  <span class="sub">신품 재고 상품</span>
+                </th>
+                <td><span class="tag new">신품</span></td>
+                <td class="num">289,900원</td>
+                <td class="num">3,000원</td>
+                <td class="num total">292,900원</td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="삼성 DDR4 16GB 신품 스마트스토어에서 보기">구매하기</a></td>
+              </tr>
+
+              <tr class="group-row"><th colspan="6" scope="colgroup">노트북 메모리 (RAM)</th></tr>
+              <tr>
+                <th scope="row">
+                  삼성 DDR4 8GB PC4-21300 2666V 노트북용
+                  <span class="sub">노트북용 SO-DIMM · 중고</span>
+                </th>
+                <td><span class="tag used">중고</span></td>
+                <td class="num">53,500원</td>
+                <td class="num">상품 페이지 확인</td>
+                <td class="num total">—</td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/13841859426" target="_blank" rel="noopener" aria-label="노트북용 DDR4 8GB 2666V 중고 구매하기">구매하기</a></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  삼성 DDR4 8GB PC4-25600 노트북용 (신품)
+                  <span class="sub">리뷰 5 · 평점 5.0 · 노트북 램 추가 인기 상품</span>
+                </th>
+                <td><span class="tag new">신품</span></td>
+                <td class="num">145,900원</td>
+                <td class="num">3,000원</td>
+                <td class="num total">148,900원</td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="노트북용 DDR4 8GB 신품 스마트스토어에서 보기">구매하기</a></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  삼성 DDR4 16GB PC4-25600 노트북용 (신품)
+                  <span class="sub">노트북 고용량 업그레이드용</span>
+                </th>
+                <td><span class="tag new">신품</span></td>
+                <td class="num">262,900원</td>
+                <td class="num">3,000원</td>
+                <td class="num total">265,900원</td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="노트북용 DDR4 16GB 신품 스마트스토어에서 보기">구매하기</a></td>
+              </tr>
+
+              <tr class="group-row"><th colspan="6" scope="colgroup">저장장치 (HDD · SSD)</th></tr>
+              <tr>
+                <th scope="row">
+                  중고 노트북 HDD 2.5인치 500GB
+                  <span class="sub">리뷰 82 · 구매 33 · 노트북 저장공간 교체용</span>
+                </th>
+                <td><span class="tag used">중고</span></td>
+                <td class="num">14,900원</td>
+                <td class="num">3,500원</td>
+                <td class="num total">18,400원</td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/11662422209" target="_blank" rel="noopener" aria-label="중고 노트북 HDD 500GB 구매하기">구매하기</a></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  중고 데스크탑 HDD 3.5인치 500GB
+                  <span class="sub">데스크탑 보조 저장장치용</span>
+                </th>
+                <td><span class="tag used">중고</span></td>
+                <td class="num">15,900원</td>
+                <td class="num">3,500원</td>
+                <td class="num total">19,400원</td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/10124601354" target="_blank" rel="noopener" aria-label="중고 데스크탑 HDD 500GB 구매하기">구매하기</a></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  중고 SSD 240GB
+                  <span class="sub">SATA SSD · 구형 PC 부팅 속도 개선용</span>
+                </th>
+                <td><span class="tag used">중고</span></td>
+                <td class="num">42,900원</td>
+                <td class="num">3,500원</td>
+                <td class="num total">46,400원</td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="중고 SSD 240GB 스마트스토어에서 보기">구매하기</a></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  WD Blue SA510 500GB SSD (신품)
+                  <span class="sub">SATA 2.5인치 SSD</span>
+                </th>
+                <td><span class="tag new">신품</span></td>
+                <td class="num">210,900원</td>
+                <td class="num">3,000원</td>
+                <td class="num total">213,900원</td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" aria-label="WD Blue SA510 500GB SSD 스마트스토어에서 보기">구매하기</a></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  삼성 870 EVO 500GB SSD 정품
+                  <span class="sub">SATA 2.5인치 SSD</span>
+                </th>
+                <td><span class="tag new">정품</span></td>
+                <td class="num">396,900원</td>
+                <td class="num">3,000원</td>
+                <td class="num total">399,900원</td>
+                <td><a class="buy-btn" href="https://smartstore.naver.com/dsanict1202/products/7215635171" target="_blank" rel="noopener" aria-label="삼성 870 EVO 500GB SSD 구매하기">구매하기</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">
+          ※ 위 가격은 2026년 12월 18일 오전 기준 대산마켓 스마트스토어 판매가입니다. 가격·재고·쿠폰 적용 여부는 수시로 달라질 수 있으므로 결제 전 스마트스토어 상품 페이지에서 최종 금액을 확인해 주세요.
+        </p>
+        <div class="extra-items">
+          <strong>그 밖의 인기 품목:</strong> DDR3 4GB 데스크탑용 (9,900원~), 노트북 DDR3L 4GB (12,900원), SSD 120GB (16,900원) 등 180여 종을 판매 중입니다.
+          <a href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener">스마트스토어 전체 상품 보기 →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Compatibility -->
+    <section class="section" id="compatibility" aria-labelledby="compat-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">COMPATIBILITY · 호환성 안내</p>
+          <h2 id="compat-title">내 PC에 맞는 메모리 고르는 법</h2>
+          <p>
+            컴퓨터 메모리는 세대(DDR3·DDR4)와 기기 종류(데스크탑·노트북)가 맞아야 합니다.
+            아래 3단계만 확인하면 호환 실패를 크게 줄일 수 있습니다.
+          </p>
+        </div>
+
+        <div class="compat-grid">
+          <ol class="steps">
+            <li>
+              <strong>데스크탑인지 노트북인지 확인</strong>
+              <p>데스크탑은 긴 <strong>DIMM</strong>, 노트북은 짧은 <strong>SO-DIMM</strong> 규격입니다. 크기와 핀 모양이 달라 서로 끼울 수 없습니다.</p>
+            </li>
+            <li>
+              <strong>DDR3 / DDR4 세대 확인</strong>
+              <p>메인보드가 지원하는 세대만 사용할 수 있습니다. DDR3(PC3)와 DDR4(PC4)는 홈 위치가 달라 서로 호환되지 않습니다.</p>
+            </li>
+            <li>
+              <strong>속도·용량 확인</strong>
+              <p>대표 규격은 DDR3 <strong>PC3-12800(1600MHz)</strong>, DDR4 <strong>PC4-17000(2133P)</strong>·<strong>PC4-21300(2666V)</strong>입니다. 같은 DDR4라면 2133P·2666V 모두 사용할 수 있고, 메인보드가 지원하는 속도에 맞춰 동작합니다.</p>
+            </li>
+          </ol>
+
+          <aside class="callout" aria-label="무료 호환 상담 안내">
+            <h3>호환이 헷갈리면 카카오톡으로 물어보세요</h3>
+            <p>구매 전 호환 상담은 <strong>무료</strong>입니다. PC·노트북 모델명이나 화면 사진 한 장만 보내 주시면 맞는 규격을 알려 드립니다.</p>
+            <ul>
+              <li>Windows: <strong>Ctrl+Shift+Esc</strong> → 성능 → 메모리에서 DDR3/DDR4, 속도, DIMM/SO-DIMM 확인</li>
+              <li>모델명을 모르면 PC·노트북 모델명 또는 메모리 화면 캡처 전송</li>
+              <li>주문 후에도 출고 전 <strong>호환성 체크 문자</strong>를 보내 한 번 더 확인</li>
+              <li>장착 후 막히면 <strong>유료 1:1 전문가 원격점검</strong>으로 도움</li>
+            </ul>
+            <span class="kakao">카카오톡 ID: daesansvc</span>
+            <small>스마트스토어 상품 페이지의 톡톡으로도 문의할 수 있습니다.</small>
+          </aside>
+        </div>
+
+        <div class="table-wrap spec-wrap">
+          <table class="spec">
+            <caption>컴퓨터 메모리 규격별 호환 안내 요약</caption>
+            <thead>
+              <tr>
+                <th scope="col">구분</th>
+                <th scope="col">DDR3 데스크탑</th>
+                <th scope="col">DDR4 데스크탑</th>
+                <th scope="col">DDR4 노트북</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">대표 규격</th>
+                <td>PC3-12800 (1600MHz)</td>
+                <td>PC4-17000 (2133P) · PC4-21300 (2666V)</td>
+                <td>PC4-21300 (2666V) · PC4-25600</td>
+              </tr>
+              <tr>
+                <th scope="row">폼 팩터</th>
+                <td>DIMM (긴 모델)</td>
+                <td>DIMM (긴 모델)</td>
+                <td>SO-DIMM (짧은 모델)</td>
+              </tr>
+              <tr>
+                <th scope="row">주로 쓰는 기기</th>
+                <td>약 2015년 이전 출시된 구형 데스크탑 PC</td>
+                <td>약 2015년 이후 출시된 데스크탑 PC</td>
+                <td>DDR4를 지원하는 노트북</td>
+              </tr>
+              <tr>
+                <th scope="row">대산마켓 대표 상품</th>
+                <td><a href="https://smartstore.naver.com/dsanict1202/products/12552835359" target="_blank" rel="noopener">삼성 DDR3 8GB 21,900원</a></td>
+                <td><a href="https://smartstore.naver.com/dsanict1202/products/13905892090" target="_blank" rel="noopener">삼성 DDR4 8GB 52,900원~</a> · <a href="https://smartstore.naver.com/dsanict1202/products/12867185518" target="_blank" rel="noopener">2666V 53,400원</a> · 16GB 132,900원~</td>
+                <td><a href="https://smartstore.naver.com/dsanict1202/products/13841859426" target="_blank" rel="noopener">노트북 DDR4 8GB 53,500원~</a> · 16GB 262,900원</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">
+          ※ 출시 연도는 일반적인 기준이며, 실제 호환 여부는 메인보드·CPU 모델에 따라 달라질 수 있습니다. 확실하지 않으면 카카오톡 <strong>daesansvc</strong>로 문의해 주세요.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. Trust / strengths -->
+    <section class="section section-white" id="trust" aria-labelledby="trust-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">WHY DAESAN · 대산마켓의 약속</p>
+          <h2 id="trust-title">중고 부품이어도 안심하고 살 수 있는 이유</h2>
+          <p>대산마켓은 부품만 보내고 끝내지 않습니다. 구매 전부터 장착 후까지 전문가가 함께 확인합니다.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-num" aria-hidden="true">01</div>
+            <div>
+              <h3>출고 전 호환성 체크 문자</h3>
+              <p>주문해 주시면 발송 전에 사용 중인 PC·노트북 모델과 메모리 규격이 맞는지 문자로 한 번 더 확인해 드립니다. 호환이 안 될 부품은 보내지 않습니다.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-num" aria-hidden="true">02</div>
+            <div>
+              <h3>발송 전 작동 테스트 사진 전송</h3>
+              <p>출고 전 실제로 장착해 인식과 작동을 확인한 테스트 사진을 100% 보내 드립니다. 받아 보기 전에 어떤 상태인지 미리 확인할 수 있습니다.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-num" aria-hidden="true">03</div>
+            <div>
+              <h3>구매 전 무료 호환 상담 · 구매 후 유료 1:1 원격점검</h3>
+              <p>사기 전에는 카카오톡 <strong>daesansvc</strong>로 무료 호환 상담을 해 드립니다. 장착 후 인식이나 설정이 막히면 유료 1:1 전문가 원격점검으로 하나부터 열까지 도와드립니다.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-num" aria-hidden="true">04</div>
+            <div>
+              <h3>대산C&amp;C 고장 난 컴퓨터·노트북·모니터 매입 연계</h3>
+              <p>안양·의왕·군포·북수원 지역에서 고장 난 컴퓨터·노트북·모니터와 기업·공공기관 불용 전산장비를 매입합니다. 자세한 내용은 <a href="https://ssunglass.tistory.com" target="_blank" rel="noopener">매입 블로그(ssunglass.tistory.com)</a>에서 확인하세요.</p>
+            </div>
+          </article>
+        </div>
+
+        <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+          <div class="reviews-head">
+            <h3 id="reviews-title">실제 구매자 후기</h3>
+            <p>대산마켓에서 실제로 구매한 고객님이 남겨 주신 5점 리뷰입니다.</p>
+          </div>
+          <div class="review-grid">
+            <article class="review-card">
+              <div class="review-top">
+                <span class="stars" aria-label="별점 5점 만점에 5점">★★★★★</span>
+                <span class="review-meta">2026.12.17 · 66hy***** · 5점 포토리뷰</span>
+              </div>
+              <blockquote>잘 돌아갑니다. 원격서비스도 너무 좋았어요. 감사해요^^</blockquote>
+              <p class="review-use">부품을 받아 사용하면서 구매 후 <strong>유료 1:1 전문가 원격 점검 서비스</strong>까지 이용한 고객님이 ‘원격서비스도 너무 좋았다’고 남겨 주신 5점 포토리뷰입니다.</p>
+            </article>
+            <article class="review-card">
+              <div class="review-top">
+                <span class="stars" aria-label="별점 5점 만점에 5점">★★★★★</span>
+                <span class="review-meta">2026.12.15 · seoh***** · 5점 리뷰</span>
+              </div>
+              <blockquote>제품 출고 전 호환여부 체크 문자 정말 좋습니다</blockquote>
+              <p class="review-use">주문 후 발송 전, 판매자가 호환 가능 여부를 직접 확인해 드리는 ‘출고 전 호환성 체크 문자’를 실제 고객님이 칭찬해 주신 후기입니다.</p>
+            </article>
+            <article class="review-card">
+              <div class="review-top">
+                <span class="stars" aria-label="별점 5점 만점에 5점">★★★★★</span>
+                <span class="review-meta">2026.12.13 · vm**** · 5점 리뷰</span>
+              </div>
+              <blockquote>새컴 사기는 뭐한데 컴터가 렉이 좀 있는것같아서 간단하게 업글 해볼려고 샀습니다. 다행이 한번에 잘 인식하네요.</blockquote>
+              <p class="review-use">새 컴퓨터를 사기 부담스러워 간단한 램 업그레이드를 택한 고객님이 ‘한 번에 잘 인식’했다고 남겨 주신 후기입니다.</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- 5. Shipping & refund -->
+    <section class="section" id="shipping" aria-labelledby="shipping-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">SHIPPING &amp; REFUND · 배송·환불 기준</p>
+          <h2 id="shipping-title">배송·교환·환불 기준</h2>
+          <p>주문 전에 꼭 확인해 주세요. 아래 내용은 기본 기준이며, 정확한 내용은 스마트스토어 상품 페이지의 ‘배송·교환·반품 안내’가 우선합니다.</p>
+        </div>
+        <div class="policy-grid">
+          <article class="policy-card">
+            <h3>배송 안내</h3>
+            <ul class="policy-list">
+              <li><strong>배송비:</strong> 상품별 3,000원~3,500원 (결제 화면 표시 기준)</li>
+              <li><strong>발송 절차:</strong> 주문 → 출고 전 호환성 체크 문자 → 작동 테스트 사진 전송 → 발송</li>
+              <li><strong>배송 기간:</strong> 최근 주문 기준 평균 2일 내 도착 비율 86%</li>
+              <li><strong>배송 방법:</strong> 택배 배송 (네이버페이 결제)</li>
+            </ul>
+          </article>
+          <article class="policy-card">
+            <h3>교환·환불 안내</h3>
+            <ul class="policy-list">
+              <li><strong>신청 기간:</strong> 상품 수령 후 7일 이내</li>
+              <li><strong>단순 변심:</strong> 왕복 배송비 구매자 부담</li>
+              <li><strong>상품 불량·오배송:</strong> 배송비 판매자 부담, 교환 또는 환불 처리</li>
+              <li><strong>반품 제한:</strong> 사용 흔적 등으로 상품 가치가 훼손된 경우 제한될 수 있음</li>
+              <li><strong>문의:</strong> 카카오톡 <strong>daesansvc</strong> 또는 스마트스토어 톡톡</li>
+            </ul>
+          </article>
+        </div>
+        <p class="table-note">
+          ※ 전자상거래 등에서의 소비자보호에 관한 법률 및 네이버 스마트스토어 기준을 따릅니다. 호환성 문제로 인식이 되지 않는 경우에도 수령 후 7일 이내에 연락해 주시면 확인 후 교환·환불을 안내해 드립니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. FAQ -->
+    <section class="section section-white" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">FAQ · 자주 묻는 질문</p>
+          <h2 id="faq-title">자주 묻는 질문 (FAQ)</h2>
+          <p>컴퓨터 메모리·부품 구매 전에 가장 많이 묻는 질문을 모았습니다.</p>
+        </div>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3><span class="q" aria-hidden="true">Q</span>대산마켓은 어떤 가게인가요?</h3>
+            <p>대산마켓은 대산C&amp;C가 운영하는 네이버 스마트스토어(https://smartstore.naver.com/dsanict1202)로, 삼성 DDR3·DDR4 데스크탑/노트북 메모리와 중고 HDD·SSD 등 컴퓨터 부품을 판매합니다. 출고 전 호환성 체크 문자와 작동 테스트 사진 전송으로 호환 문제를 줄여 드립니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q" aria-hidden="true">Q</span>컴퓨터 메모리(램)는 DDR3와 DDR4 중 무엇을 사야 하나요?</h3>
+            <p>사용 중인 PC가 지원하는 세대에 맞춰야 합니다. 메인보드가 DDR3를 지원하면 DDR3(PC3), DDR4를 지원하면 DDR4(PC4)를 선택해야 하며, 두 규격은 홈 위치가 달라 서로 호환되지 않습니다. Windows 작업 관리자 → 성능 → 메모리에서 DDR 세대와 속도를 확인하거나, PC·노트북 모델명을 카카오톡 daesansvc로 보내 주시면 무료로 확인해 드립니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q" aria-hidden="true">Q</span>데스크탑용과 노트북용 메모리는 어떻게 다른가요?</h3>
+            <p>데스크탑용은 긴 DIMM, 노트북용은 짧은 SO-DIMM 규격으로 크기와 핀 모양이 달라 서로 호환되지 않습니다. 구매 전 꼭 사용 기기에 맞는 규격을 선택해 주세요.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q" aria-hidden="true">Q</span>DDR4 2133P와 2666V는 어떤 차이가 있나요?</h3>
+            <p>둘 다 데스크탑용 DDR4 메모리입니다. 2133P(PC4-17000)는 2133MHz, 2666V(PC4-21300)는 2666MHz 규격으로 2666V가 더 빠릅니다. 메인보드가 지원하는 속도에 맞춰 동작하므로 둘 다 DDR4를 지원하는 PC라면 사용할 수 있으며, 정확한 호환 여부는 메인보드·CPU 모델로 확인하는 것이 가장 정확합니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q" aria-hidden="true">Q</span>중고 메모리·하드디스크를 사도 괜찮을까요?</h3>
+            <p>대산마켓의 중고 부품은 출고 전 호환성 체크와 작동 테스트를 거치고, 테스트 사진을 보내드린 뒤 발송합니다. DDR3 8GB 12800 상품은 리뷰 100여 건·평점 4.93을 받고 있습니다. 수령 후 7일 이내 불량·오배송은 교환·환불을 도와드립니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q" aria-hidden="true">Q</span>내 PC와 호환이 되는지 어떻게 확인하나요?</h3>
+            <p>Windows 작업 관리자(Ctrl+Shift+Esc) → 성능 → 메모리에서 DDR3/DDR4 세대, 속도(MHz), 폼 팩터(DIMM/SO-DIMM)를 확인할 수 있습니다. 모르겠으면 PC·노트북 모델명 또는 화면 사진을 카카오톡 daesansvc(또는 스마트스토어 톡톡)로 보내 주시면 무료로 호환 여부를 확인해 드립니다. 주문 후에도 출고 전 호환 체크 문자를 보내드립니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q" aria-hidden="true">Q</span>배송비와 배송 기간은 어떻게 되나요?</h3>
+            <p>배송비는 상품별로 3,000원~3,500원이며, 출고 전 호환 체크와 테스트 사진 전송 후 발송합니다. 최근 주문 기준 평균 2일 내 도착 비율이 86%입니다. 정확한 배송비는 스마트스토어 상품 페이지에서 확인할 수 있습니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q" aria-hidden="true">Q</span>반품·교환·환불 기준은 어떻게 되나요?</h3>
+            <p>수령 후 7일 이내에 신청할 수 있습니다. 단순 변심은 왕복 배송비가 구매자 부담이고, 상품 불량·오배송은 판매자 부담입니다. 사용 흔적 등으로 상품 가치가 훼손된 경우 제한될 수 있으며, 자세한 기준은 스마트스토어 상품 페이지의 배송·교환·반품 안내를 따릅니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q" aria-hidden="true">Q</span>원격점검은 무료인가요?</h3>
+            <p>구매 전 호환 상담은 무료입니다. 구매 후 장착·인식·설정 등 막히는 부분은 유료 1:1 전문가 원격점검으로 하나부터 열까지 도와드립니다. 카카오톡 daesansvc로 문의해 주세요.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q" aria-hidden="true">Q</span>고장 난 컴퓨터·노트북·모니터도 처리할 수 있나요?</h3>
+            <p>네. 대산C&amp;C가 안양·의왕·군포·북수원 지역에서 고장 난 컴퓨터·노트북·모니터와 기업·공공기관 불용 전산장비를 매입합니다. 자세한 내용은 매입 블로그(https://ssunglass.tistory.com) 또는 카카오톡 daesansvc로 문의해 주세요.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h3>대산마켓 · 대산C&amp;C</h3>
+          <p>삼성 DDR3·DDR4 컴퓨터 메모리와 중고 HDD·SSD를 판매하는 네이버 스마트스토어입니다. 출고 전 호환성 체크 문자와 작동 테스트 사진을 보내 드립니다.</p>
+          <p>카카오톡 상담 ID: <strong style="color:#fff;">daesansvc</strong></p>
+        </div>
+        <div>
+          <h3>바로가기</h3>
+          <ul>
+            <li><a href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener">네이버 스마트스토어</a></li>
+            <li><a href="https://m.smartstore.naver.com/dsanict1202" target="_blank" rel="noopener">모바일 스토어</a></li>
+            <li><a href="#products">취급 부품·가격</a></li>
+            <li><a href="#compatibility">호환성 안내</a></li>
+            <li><a href="#faq">자주 묻는 질문</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>채널 안내</h3>
+          <ul>
+            <li><a href="https://ssunglass.tistory.com" target="_blank" rel="noopener">대산C&amp;C 매입 블로그</a> (고장 난 컴퓨터·노트북·모니터 매입)</li>
+            <li><a href="https://www.instagram.com/daesansvc/" target="_blank" rel="noopener">인스타그램 @daesansvc</a></li>
+            <li><a href="https://www.youtube.com/@geeksstudio-o1n" target="_blank" rel="noopener">유튜브 Geeks Studio</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 대산C&amp;C · 대산마켓. 가격·재고는 2026년 12월 18일 기준이며, 실제 판매 조건은 네이버 스마트스토어 상품 페이지가 우선합니다.</p>
+        <p>매입 문의: 안양·의왕·군포·북수원 지역 고장 난 컴퓨터·노트북·모니터 및 기업·공공기관 불용 전산장비.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

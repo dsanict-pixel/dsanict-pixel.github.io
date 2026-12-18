@@ -1,0 +1,87 @@
+# 대산마켓 (대산C&C) 공식 안내 페이지 robots.txt
+# 검색엔진 및 AI 검색 크롤러의 수집을 모두 허용합니다.
+# 운영 도메인: GitHub Pages (https://dsanict-pixel.github.io/)
+
+User-agent: *
+Allow: /
+
+# ---- 검색엔진 ----
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: NaverBot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Daum
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# ---- AI 검색 · AI 크롤러 ----
+# OpenAI (ChatGPT 검색·사용자 열람·학습)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+# Google (Gemini · AI 요약)
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Anthropic (Claude 검색)
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# 기타 AI 검색·요약 서비스
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://dsanict-pixel.github.io/sitemap.xml
