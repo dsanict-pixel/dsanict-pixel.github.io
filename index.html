@@ -372,7 +372,7 @@
     }
   </style>
 
-  <!-- 구조화 데이터: Organization(OnlineStore) + WebSite + FAQPage -->
+  <!-- 구조화 데이터: Organization(OnlineStore) + ItemList(취급 부품) + WebSite + FAQPage -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -403,93 +403,63 @@
             "availableLanguage": "ko",
             "description": "카카오톡 ID daesansvc (구매 전 호환 상담·주문 문의·매입 문의)"
           }
-        ],
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "대산마켓 취급 컴퓨터 부품",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Product",
-                "name": "삼성 DDR3 8GB PC3-12800 데스크탑용 메모리 (중고·검수완료)",
-                "category": "컴퓨터 메모리"
-              },
-              "availability": "https://schema.org/InStock",
-              "url": "https://smartstore.naver.com/dsanict1202/products/12552835359"
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Product",
-                "name": "삼성 DDR4 8GB PC4-2133P 데스크탑용 메모리 (중고·검수완료)",
-                "category": "컴퓨터 메모리"
-              },
-              "availability": "https://schema.org/InStock",
-              "url": "https://smartstore.naver.com/dsanict1202/products/13905892090"
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Product",
-                "name": "삼성 DDR4 8GB PC4-21300 2666V 데스크탑용 메모리 (중고·검수완료)",
-                "category": "컴퓨터 메모리"
-              },
-              "availability": "https://schema.org/InStock",
-              "url": "https://smartstore.naver.com/dsanict1202/products/12867185518"
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Product",
-                "name": "삼성 DDR4 16GB 데스크탑용 메모리 (중고)",
-                "category": "컴퓨터 메모리"
-              },
-              "availability": "https://schema.org/InStock",
-              "url": "https://smartstore.naver.com/dsanict1202"
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Product",
-                "name": "중고 노트북 HDD 2.5인치 500GB",
-                "category": "저장장치"
-              },
-              "availability": "https://schema.org/InStock",
-              "url": "https://smartstore.naver.com/dsanict1202/products/11662422209"
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Product",
-                "name": "중고 데스크탑 HDD 3.5인치 500GB",
-                "category": "저장장치"
-              },
-              "availability": "https://schema.org/InStock",
-              "url": "https://smartstore.naver.com/dsanict1202/products/10124601354"
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Product",
-                "name": "중고 SSD 240GB",
-                "category": "저장장치"
-              },
-              "availability": "https://schema.org/InStock",
-              "url": "https://smartstore.naver.com/dsanict1202"
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Product",
-                "name": "삼성 870 EVO 500GB 정품 SSD",
-                "category": "저장장치"
-              },
-              "availability": "https://schema.org/InStock",
-              "url": "https://smartstore.naver.com/dsanict1202/products/7215635171"
-            }
-          ]
-        }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://dsanict-pixel.github.io/#parts",
+        "name": "대산마켓 취급 컴퓨터 부품",
+        "description": "대산마켓(대산C&C)이 판매하는 주요 컴퓨터 부품 목록입니다. 실시간 판매가·재고는 네이버 스마트스토어 상품 페이지에서 확인할 수 있습니다.",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "삼성 DDR3 8GB PC3-12800 데스크탑용 메모리 (중고·검수완료)",
+            "url": "https://smartstore.naver.com/dsanict1202/products/12552835359"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "삼성 DDR4 8GB PC4-2133P 데스크탑용 메모리 (중고·검수완료)",
+            "url": "https://smartstore.naver.com/dsanict1202/products/13905892090"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "삼성 DDR4 8GB PC4-21300 2666V 데스크탑용 메모리 (중고·검수완료)",
+            "url": "https://smartstore.naver.com/dsanict1202/products/12867185518"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "삼성 DDR4 16GB 데스크탑용 메모리 (중고)",
+            "url": "https://smartstore.naver.com/dsanict1202"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "중고 노트북 HDD 2.5인치 500GB",
+            "url": "https://smartstore.naver.com/dsanict1202/products/11662422209"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "중고 데스크탑 HDD 3.5인치 500GB",
+            "url": "https://smartstore.naver.com/dsanict1202/products/10124601354"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "중고 SSD 240GB",
+            "url": "https://smartstore.naver.com/dsanict1202"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "삼성 870 EVO 500GB 정품 SSD",
+            "url": "https://smartstore.naver.com/dsanict1202/products/7215635171"
+          }
+        ]
       },
       {
         "@type": "WebSite",
