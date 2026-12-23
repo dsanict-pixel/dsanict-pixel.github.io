@@ -1,6 +1,7 @@
 # 대산마켓 (대산C&C) 공식 안내 페이지 robots.txt
 # 검색엔진 및 AI 검색 크롤러의 수집을 모두 허용합니다.
 # 운영 도메인: GitHub Pages (https://dsanict-pixel.github.io/)
+# AI 검색·요약용 안내 파일: https://dsanict-pixel.github.io/llms.txt
 
 User-agent: *
 Allow: /

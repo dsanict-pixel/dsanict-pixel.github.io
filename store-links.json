@@ -1,0 +1,63 @@
+{
+  "_comment": "대산마켓(대산C&C) 공식 안내 페이지 링크 단일 설정 파일. 쇼핑몰(스마트스토어 → 카페24·자사몰 등)을 옮길 때 이 파일의 URL만 바꾸면 모든 페이지의 버튼 주소(data-store-link)가 일괄 변경됩니다.",
+  "updated": "2026-12-23",
+  "primary_store_name": "네이버 스마트스토어 대산마켓",
+  "primary_store_url": "https://smartstore.naver.com/dsanict1202",
+  "primary_store_mobile_url": "https://m.smartstore.naver.com/dsanict1202",
+  "fallback_blog_url": "https://dsanict1202.tistory.com",
+  "purchase_blog_url": "https://ssunglass.tistory.com",
+  "contact": {
+    "kakao_id": "daesansvc",
+    "kakao_channel_url": "",
+    "service_area": "안양·의왕·군포·북수원"
+  },
+  "products": {
+    "ddr3_8gb": {
+      "name": "삼성 DDR3 8GB PC3-12800 데스크탑용 (중고·검수완료)",
+      "url": "https://smartstore.naver.com/dsanict1202/products/12552835359"
+    },
+    "ddr4_8gb_2133p": {
+      "name": "삼성 DDR4 8GB PC4-2133P 데스크탑용 (중고·검수완료)",
+      "url": "https://smartstore.naver.com/dsanict1202/products/13905892090"
+    },
+    "ddr4_8gb_2666v": {
+      "name": "삼성 DDR4 8GB PC4-21300 2666V 데스크탑용 (중고·검수완료)",
+      "url": "https://smartstore.naver.com/dsanict1202/products/12867185518"
+    },
+    "ddr4_16gb": {
+      "name": "삼성 DDR4 16GB 데스크탑용 (중고)",
+      "url": "https://smartstore.naver.com/dsanict1202"
+    },
+    "notebook_ddr4_8gb_2666v": {
+      "name": "삼성 DDR4 8GB PC4-21300 2666V 노트북용 (중고)",
+      "url": "https://smartstore.naver.com/dsanict1202/products/13841859426"
+    },
+    "laptop_hdd_500gb": {
+      "name": "중고 노트북 HDD 2.5인치 500GB",
+      "url": "https://smartstore.naver.com/dsanict1202/products/11662422209"
+    },
+    "desktop_hdd_500gb": {
+      "name": "중고 데스크탑 HDD 3.5인치 500GB",
+      "url": "https://smartstore.naver.com/dsanict1202/products/10124601354"
+    },
+    "used_ssd_240gb": {
+      "name": "중고 SSD 240GB (SATA)",
+      "url": "https://smartstore.naver.com/dsanict1202"
+    },
+    "ssd_870_evo_500gb": {
+      "name": "삼성 870 EVO 500GB SSD 정품",
+      "url": "https://smartstore.naver.com/dsanict1202/products/7215635171"
+    },
+    "ssd_wd_blue_sa510_500gb": {
+      "name": "WD Blue SA510 500GB SSD (신품)",
+      "url": "https://smartstore.naver.com/dsanict1202"
+    }
+  },
+  "social": {
+    "tistory_main": "https://dsanict1202.tistory.com",
+    "tistory_buyback": "https://ssunglass.tistory.com",
+    "youtube_main": "https://www.youtube.com/@DS_ThinkBlend",
+    "youtube_studio": "https://www.youtube.com/@geeksstudio-o1n",
+    "instagram": "https://www.instagram.com/daesansvc"
+  }
+}

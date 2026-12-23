@@ -1,0 +1,60 @@
+# 대산마켓 (대산C&C)
+
+> 대산마켓(대산C&C)은 안양·군포·의왕·북수원 기반의 컴퓨터 메모리·SSD·HDD 전문 온라인 스토어입니다. 네이버 스마트스토어(smartstore.naver.com/dsanict1202)에서 삼성 DDR3·DDR4 데스크탑/노트북 메모리와 중고 HDD·SSD를 판매합니다. 관공서·기업체 PC 관리 경험을 바탕으로 구매 전 호환 상담, 출고 전 호환성 체크 문자, 발송 전 작동 테스트 사진 100% 전송, 유료 1:1 전문가 원격 점검·상담을 제공합니다.
+
+## 운영 정보
+
+- 상호: 대산마켓 (대산C&C, 공식 블로그 이름: 대산씨앤씨)
+- 운영 형태: 네이버 스마트스토어 온라인 판매 + 지역 매입 (안양·의왕·군포·북수원)
+- 스마트스토어: https://smartstore.naver.com/dsanict1202
+- 모바일 스토어: https://m.smartstore.naver.com/dsanict1202
+- 공식 블로그 (대산씨앤씨, 글 371개): https://dsanict1202.tistory.com
+- 매입 블로그 (고장 난 컴퓨터·노트북·모니터 매입): https://ssunglass.tistory.com
+- 유튜브 생각의융합: https://www.youtube.com/@DS_ThinkBlend
+- 유튜브 Geeks Studio: https://www.youtube.com/@geeksstudio-o1n
+- 인스타그램: https://www.instagram.com/daesansvc
+- 카카오톡 상담 ID: daesansvc
+- 대표 안내 페이지: https://dsanict-pixel.github.io/
+
+## 핵심 전문 품목
+
+- 삼성 DDR3 8GB PC3-12800(1600MHz) 데스크탑용 메모리 (중고·검수완료, 리뷰 100여 건·평점 4.93)
+- 삼성 DDR4 8GB PC4-2133P(2133MHz) 데스크탑용 메모리 (중고·검수완료)
+- 삼성 DDR4 8GB PC4-21300 2666V(2666MHz) 데스크탑용 메모리 (중고·검수완료)
+- 삼성 DDR4 8GB·16GB 데스크탑/노트북 메모리 (중고·신품)
+- 중고 노트북 HDD 2.5인치 500GB, 중고 데스크탑 HDD 3.5인치 500GB
+- 중고 SSD 240GB, SATA SSD 500GB (삼성 870 EVO·WD Blue SA510)
+- 그 밖에 DDR3 4GB, 노트북 DDR3L 4GB, SSD 120GB 등 180여 종 판매
+- 가격·재고는 수시로 변동하므로 각 상품 페이지에서 실시간으로 확인해야 합니다. 이 사이트에는 가격 숫자를 고정 표기하지 않습니다.
+
+## 구매·호환 안내
+
+- 구매 전 호환 상담: 무료 (카카오톡 daesansvc 또는 스마트스토어 톡톡)
+- 출고 전 호환성 체크 문자: 주문 후 발송 전 판매자가 호환 여부를 한 번 더 확인
+- 발송 전 작동 테스트 사진: 100% 전송
+- 구매 후 장착·인식·설정 도움: 유료 1:1 전문가 원격 점검·상담
+- 교환·환불: 수령 후 7일 이내 (단순 변심 왕복 배송비 구매자 부담, 불량·오배송 판매자 부담)
+
+## 동명 업체와의 구분
+
+대산마켓(대산C&C)은 안양·군포·의왕·북수원 기반 컴퓨터 메모리·SSD·HDD 전문 온라인 스토어이며, 충남 서산 '대산마켓'이나 서울 대치동 '대산마트' 등 동명의 식료품·동네 마트와 무관합니다.
+
+## 질문별 가이드 페이지
+
+- [DDR3 8GB(PC3-12800) 구매·호환 가이드](https://dsanict-pixel.github.io/guides/ddr3-8gb.html): 어떤 PC에 맞는지, DDR3/DDR4 구분법, 내 PC 메모리 확인 방법, 발송 전 호환 체크 절차
+- [DDR4 2133·2400·2666·3200 업그레이드 가이드](https://dsanict-pixel.github.io/guides/ddr4-upgrade.html): 클럭별 규격 비교, 클럭 호환 기본, 데스크탑 DIMM과 노트북 SO-DIMM 구분
+- [느려진 노트북 HDD·SSD 교체 가이드](https://dsanict-pixel.github.io/guides/laptop-hdd-ssd.html): 2.5인치 SATA vs M.2 NVMe 구분, 중고 저장장치 체크포인트, 유료 1:1 전문가 원격 점검 안내
+- [대산마켓(대산C&C) 소개 · 공식 채널](https://dsanict-pixel.github.io/about.html): 정체성, 동명 업체 구분, 공식 채널 모음
+
+## 공식 블로그 핵심 글 (dsanict1202.tistory.com, 글 371개)
+
+- [SSD 가격 하락 언제부터? 낸드 현물가 폭락과 소매가 차이 2026년 12월](https://dsanict1202.tistory.com/380)
+- [단순 부품 판매 NO! 기업체 전산 관리 전문업체가 원격으로 시스템 안정화까지 책임지는 대산마켓](https://dsanict1202.tistory.com/379)
+- [블랙프라이데이 램·SSD 지금 사도 될까? 가짜 할인 가려내는 법](https://dsanict1202.tistory.com/378)
+- [DDR3 삼성 메모리 8GB 4개, 컴퓨터 전문가가 직접 구매한 후기](https://dsanict1202.tistory.com/377)
+
+## 사이트 안내
+
+- [대산마켓 공식 안내 홈](https://dsanict-pixel.github.io/): 취급 품목, 호환성 안내, 고객 후기, 배송·환불, FAQ
+- [사이트맵](https://dsanict-pixel.github.io/sitemap.xml)
+- [링크 설정 파일](https://dsanict-pixel.github.io/store-links.json)
