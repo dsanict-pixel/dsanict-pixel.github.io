@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>정품 램 구별법 2026 — 스티커·파트넘버·SPD 확인 | 대산마켓</title>
+  <meta name="description" content="2000년 기사에 나오는 ‘스티커 있으면 정품’ 구별법은 2026년에는 통하지 않습니다. 삼성 M378A(데스크톱)·M471A(노트북)·M393A(서버 RDIMM)와 SK하이닉스 HMA 파트넘버 접두어 표, CPU-Z·HWiNFO SPD 확인법과 한계, 2026년 리마킹·RDIMM 주의사항을 정리했습니다. 대산마켓(대산C&amp;C) 정품 램·중고 램 구별 가이드.">
+  <meta name="keywords" content="정품 램 구별법, 정품 램 확인, 삼성 램 파트넘버, M378A, M471A, M393A, SK하이닉스 램 파트넘버, CPU-Z SPD, HWiNFO, 리마킹 램, RDIMM, 중고 램 호환 확인, 중고 메모리 테스트 사진, DDR4 16G, DDR4 8G, 컴퓨터메모리카드, 대산마켓">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="대산C&amp;C 대산마켓">
+  <meta name="theme-color" content="#0b2545">
+  <link rel="canonical" href="https://dsanict-pixel.github.io/guides/genuine-ram-check.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="대산마켓 (대산C&amp;C)">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="정품 램 구별법 2026 — 스티커·파트넘버·SPD 확인 | 대산마켓">
+  <meta property="og:description" content="스티커만 믿으면 안 되는 이유, 삼성·SK하이닉스 DDR4 파트넘버 접두어 표, CPU-Z·HWiNFO SPD 확인과 한계, 2026년 리마킹·RDIMM 주의사항.">
+  <meta property="og:url" content="https://dsanict-pixel.github.io/guides/genuine-ram-check.html">
+  <meta property="og:image" content="https://dsanict-pixel.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="대산마켓 - 컴퓨터 메모리·컴퓨터 부품 전문">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="정품 램 구별법 2026 — 스티커·파트넘버·SPD 확인 | 대산마켓">
+  <meta name="twitter:description" content="스티커·파트넘버·SPD 3중 대조로 정품 램과 리마킹 모듈을 가려내는 방법, 2026년 주의사항.">
+  <meta name="twitter:image" content="https://dsanict-pixel.github.io/og-image.png">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2545'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='34' font-weight='800' fill='%23ffffff' font-family='sans-serif'%3E%EB%8C%80%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../site.css">
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://dsanict-pixel.github.io/guides/genuine-ram-check.html#webpage",
+      "url": "https://dsanict-pixel.github.io/guides/genuine-ram-check.html",
+      "name": "정품 램 구별법 2026 — 스티커·파트넘버·SPD 확인",
+      "description": "2000년 기사에 나오는 ‘스티커 있으면 정품’ 구별법이 2026년에 통하지 않는 이유와 삼성·SK하이닉스 DDR4 파트넘버 접두어 표, CPU-Z·HWiNFO SPD 확인법과 한계, 리마킹·RDIMM 주의사항을 정리한 대산마켓 가이드.",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-31",
+      "dateModified": "2026-12-31",
+      "isPartOf": {
+        "@id": "https://dsanict-pixel.github.io/#website"
+      },
+      "publisher": {
+        "@id": "https://dsanict-pixel.github.io/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "대산마켓 공식 안내",
+          "item": "https://dsanict-pixel.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "정품 램·중고 램 구별법 2026",
+          "item": "https://dsanict-pixel.github.io/guides/genuine-ram-check.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "정품 램은 스티커만 보면 알 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 2000년 기사에 나오는 “스티커 있으면 정품”이라는 구별법은 2026년에는 통하지 않습니다. 스티커는 누구나 출력해 붙일 수 있고, 정품 모듈을 다른 라벨로 덮는 리라벨이 가장 흔한 위조 유형입니다. 스티커·기판 인쇄·칩 각인의 파트넘버가 같은지 3중으로 대조하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "삼성 DDR4 정품 파트넘버는 어떻게 구분하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "삼성 DDR4 기준으로 데스크톱 UDIMM은 M378A…, 노트북 SO-DIMM은 M471A…, 서버 RDIMM(REG ECC)은 M393A… 접두어를 씁니다. SK하이닉스는 데스크톱 HMA…U6…, 노트북 HMA…S6…, 서버 RDIMM HMA…R7… 형식입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "서버용 램(RDIMM·ECC)을 일반 데스크탑에 꽂아도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "대부분 그렇지 않습니다. M393A…, HMA…R7… 같은 등록형 ECC(RDIMM·REG)는 일반 데스크탑 메인보드·CPU에서 동작하지 않는 경우가 많습니다. 일반 PC에는 데스크톱 UDIMM(M378A… 등)이나 노트북 SO-DIMM(M471A… 등)을 고르세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "커세어·지스킬·팀그룹 램은 비품인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아닙니다. 이들은 삼성·SK하이닉스 칩에 자체 설계 PCB를 쓰는 정식 브랜드 정품입니다. “타사 기판=비품”이라는 말은 2000년 국내 유통 관행에서 나온 표현이고, 2026년에 실제로 조심할 것은 리마킹·재포장·출처 불명 모듈입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "CPU-Z나 HWiNFO의 SPD 화면만 보면 정품인지 확정할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SPD에서 모듈 제조사·파트넘버·제조 연도를 볼 수 있지만, DDR4 SPD의 제조사 블록(320~383바이트)은 SPD CRC가 덮지 않아 파트넘버 문자열이 편집될 수 있습니다. SPD는 기본 확인 수단이고, 스티커·기판 인쇄·칩 각인과 판매처 증빙을 함께 봐야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "SPD가 아닌 다른 확인 방법이 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "스티커·기판 인쇄·칩 각인의 파트넘버 3중 대조, 윈도우 PowerShell의 Get-CimInstance Win32_PhysicalMemory | Select DeviceLocator,Manufacturer,PartNumber,ConfiguredClockSpeed 명령, 판매처의 발송 전 테스트 사진·호환 확인 증빙이 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2026년에 램값이 비싸진 이유는 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2026년 10월 DDR4 8Gb 고정거래가가 27.5달러로 조사 시작(2016년) 이후 최고치를 기록했고, 32GB DDR4 키트 가격은 2020년 94.99달러에서 2026년 198달러로 올랐다는 보도가 있습니다. 공급 감소로 리마킹·재포장 유인이 커진 시기이므로 정품 증빙을 확인하는 것이 좋습니다. 대산마켓의 판매가는 수시로 변동되므로 상품 페이지에서 확인하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "중고 램을 살 때는 어떤 증빙을 확인해야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "판매처가 발송 전에 실제 장착·작동 테스트 사진을 보내주는지, 주문 후 호환 여부를 확인해 주는지 확인하세요. 대산마켓은 주문 후 호환 확인, 발송 전 테스트 사진, 유상 선택 1:1 전문가 원격 점검(5,500원)으로 도와드립니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 바로가기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html" aria-label="대산마켓 홈으로">
+        <span class="brand-mark" aria-hidden="true">대</span>
+        <span class="brand-text">
+          <strong>대산마켓</strong>
+          <span>DAESAN MARKET · 대산C&amp;C</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="../index.html#products">취급 부품</a>
+        <a href="../index.html#compatibility">호환성 안내</a>
+        <a href="../index.html#guides">구매 가이드</a>
+        <a href="../about.html">소개</a>
+        <a class="nav-cta" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" data-store-link="store">스마트스토어 바로가기</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="breadcrumb"><a href="../index.html">대산마켓 공식 안내</a><span>›</span>정품 램·중고 램 구별법 2026</p>
+        <h1>정품 램 구별법 2026 — 스티커만 믿으면 안 되는 이유</h1>
+        <p class="lead">
+          인터넷에 도는 ‘정품 램 구별법’은 2000년 2월 기사입니다. 스티커 한 장으로 정품을 가릴 수 있다는
+          그 방법은 2026년에는 통하지 않습니다. 정품 램과 리마킹 모듈을 가려내는 파트넘버 표,
+          CPU-Z·HWiNFO SPD 확인법과 한계를 정리했습니다.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://smartstore.naver.com/dsanict1202/products/12867185518" target="_blank" rel="noopener" data-store-link="product:ddr4_8gb_2666v">DDR4 8G 2666V 실시간 가격 확인</a>
+          <a class="btn btn-ghost" href="../index.html#compatibility">내 PC 호환성 확인 방법 보기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 한눈에 보는 결론 -->
+    <div class="wrap quick-wrap" id="summary">
+      <div class="quick-answer">
+        <h2>한눈에 보는 결론</h2>
+        <p><strong>스티커만으로는 정품 램을 구분할 수 없습니다.</strong> 2000년 기사에 나오는 “스티커가 있으면 정품”이라는 말은 2026년에는 맞지 않습니다. 스티커는 누구나 출력해 붙일 수 있고, 정품 모듈을 다른 라벨로 덮는 <strong>리라벨</strong>이 가장 흔한 위조 유형입니다.</p>
+        <p>정품 여부는 ① <strong>스티커·기판 인쇄·칩 각인의 파트넘버 3중 대조</strong>, ② <strong>CPU-Z·HWiNFO의 SPD 탭</strong> 확인, ③ <strong>판매처의 발송 전 테스트 증빙</strong>으로 판단하세요. 삼성 DDR4는 데스크톱 <strong>M378A…</strong>, 노트북 <strong>M471A…</strong>, 서버 RDIMM <strong>M393A…</strong> 접두어를 씁니다. SPD도 파트넘버 문자열이 편집될 수 있는 구간이 있어 SPD 하나만으로 정품을 단정하지 않습니다.</p>
+      </div>
+    </div>
+
+    <!-- 1. 26년 전 기사 vs 2026년 현실 -->
+    <section class="section" id="myth" aria-labelledby="myth-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">01 · 26년 전 기사 vs 2026년 현실</p>
+          <h2 id="myth-title">“스티커가 있으면 정품” — 이 말은 2000년 기사입니다</h2>
+          <p>케이벤치가 2000년 2월 11일에 올린 정품·비품 램 구별법 기사를 2026년 기준으로 하나씩 따져 봤습니다.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="compare">
+            <caption>2000년 기사 주장과 2026년 판정 비교</caption>
+            <thead>
+              <tr>
+                <th scope="col">2000년 기사 주장</th>
+                <th scope="col">2026년 판정</th>
+                <th scope="col">근거</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">“스티커가 있으면 정품이라고 봐도 된다”</th>
+                <td><strong>틀림</strong> — 스티커는 출력·재부착이 쉽습니다. 정품 모듈을 다른 라벨로 덮는 리라벨이 가장 흔한 위조 유형입니다.</td>
+                <td>중고 램 구매 가이드(ram-index, 2026-12 갱신)</td>
+              </tr>
+              <tr>
+                <th scope="row">“삼성, 현대 등의 램”</th>
+                <td><strong>명칭 변경</strong> — 현대반도체는 2001년 현대그룹에서 분리됐고, 2012년 사명을 SK하이닉스로 바꿨습니다.</td>
+                <td>SK하이닉스 뉴스룸(2001-08-01), 연합뉴스(2012-02-14)</td>
+              </tr>
+              <tr>
+                <th scope="row">“타사(대만·중소) 기판 = 비품”</th>
+                <td><strong>오해</strong> — 커세어·G.SKILL·팀그룹 등은 삼성·SK하이닉스 칩에 자체 설계 PCB를 쓰는 정식 브랜드 정품입니다.</td>
+                <td>기사 원문, 파트넘버·라벨 해설(ram-index)</td>
+              </tr>
+              <tr>
+                <th scope="row">“램은 차액이 크지 않아 정교한 비품이 유통되지 않는다”</th>
+                <td><strong>2026년엔 다름</strong> — DDR4 8Gb 고정거래가가 2026년 10월 27.5달러로 조사 시작(2016년) 이후 최고치를 기록했습니다. 32GB DDR4 키트 가격은 2020년 94.99달러에서 2026년 198달러로 올랐다는 보도가 있습니다. 공급 감소로 리마킹·재포장 유인이 커졌습니다.</td>
+                <td>조선비즈(2026-10-30), 디지털투데이(2026-11-03), ZDNet(2026-08-24)</td>
+              </tr>
+              <tr>
+                <th scope="row">(기사에 없음)</th>
+                <td><strong>추가 경고</strong> — 출처 불명 리마킹 모듈, 서버용 ECC·REG(RDIMM)을 일반 PC에 꽂는 혼동.</td>
+                <td>디지털투데이(2026-11-03)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">
+          ※ ‘비품’이라는 말 자체가 2000년 국내 유통 관행에서 쓰이던 표현입니다. 2026년에 실제로 조심할 범주는 ‘비품 램’보다 <strong>리마킹·재포장·출처 불명 모듈</strong>입니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2. 파트넘버 접두어 표 -->
+    <section class="section section-white" id="partnumber" aria-labelledby="partnumber-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">02 · 파트넘버 접두어 표</p>
+          <h2 id="partnumber-title">삼성·SK하이닉스 DDR4 파트넘버 접두어로 모듈 종류를 구분합니다</h2>
+          <p>라벨이나 칩 각인에서 파트넘버 첫 글자만 봐도 데스크톱용·노트북용·서버용인지 가려낼 수 있습니다. 아래는 DDR4 모듈 기준 예시입니다.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="compare">
+            <caption>삼성·SK하이닉스 DDR4 파트넘버 접두어 (데스크톱 UDIMM / 노트북 SO-DIMM / 서버 RDIMM)</caption>
+            <thead>
+              <tr>
+                <th scope="col">제조사</th>
+                <th scope="col">데스크톱 UDIMM</th>
+                <th scope="col">노트북 SO-DIMM</th>
+                <th scope="col">서버 RDIMM (REG ECC)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">삼성 (Samsung)</th>
+                <td><strong>M378A…</strong></td>
+                <td><strong>M471A…</strong></td>
+                <td><strong>M393A…</strong></td>
+              </tr>
+              <tr>
+                <th scope="row">SK하이닉스 (SK hynix)</th>
+                <td><strong>HMA…U6…</strong></td>
+                <td><strong>HMA…S6…</strong></td>
+                <td><strong>HMA…R7…</strong></td>
+              </tr>
+              <tr>
+                <th scope="row">일반 PC 사용</th>
+                <td>가능 (데스크탑용)</td>
+                <td>노트북용</td>
+                <td>일반 데스크탑에서는 대부분 동작하지 않음</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="note-box">
+          <strong>읽는 법:</strong> 예를 들어 삼성 칩 라벨에 <strong>M378A</strong>로 시작하면 DDR4 데스크톱용(U·DIMM),
+          <strong>M471A</strong>면 DDR4 노트북용(SO-DIMM), <strong>M393A</strong>면 서버용 RDIMM(REG ECC)입니다.
+          스티커에 적힌 파트넘버, 기판에 인쇄된 번호, 칩에 새겨진 각인이 <strong>모두 같은 접두어</strong>인지 확인하세요.
+        </div>
+        <p class="table-note">
+          ※ 접두어는 DDR4 모듈 기준의 대표 형식입니다. 삼성 반도체 정품 확인 페이지(samsung.com/semiconductor/support/selection-tools)에서 파트넘버 목록을 대조할 수 있지만, 화면이 개편되어 직접 검색하는 방식이 아니므로 이 가이드에서는 파트넘버 형식 대조로 안내합니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. 2026년 실제 확인 순서 -->
+    <section class="section" id="howto" aria-labelledby="howto-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">03 · 2026년 실제 확인 순서</p>
+          <h2 id="howto-title">정품 램 확인은 이 3단계 순서로 합니다</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <strong>스티커 ↔ 기판 인쇄 ↔ 칩 각인 3중 대조</strong>
+            <p>라벨·SPD·실리콘은 서로 독립된 3개 출처라 하나만 위조하면 들통납니다. 예: 삼성 DDR4 데스크톱 <strong>M378A…</strong>, 노트북 <strong>M471A…</strong>, 서버 RDIMM <strong>M393A…</strong> / SK하이닉스 DDR4 UDIMM <strong>HMA…U6…</strong>, SODIMM <strong>HMA…S6…</strong>, RDIMM <strong>HMA…R7…</strong></p>
+          </li>
+          <li>
+            <strong>CPU-Z SPD 탭 또는 HWiNFO 메모리 항목</strong>
+            <p>모듈 제조사·파트넘버·제조 연도를 읽습니다. 윈도우 PowerShell에서는 <code>Get-CimInstance Win32_PhysicalMemory | Select DeviceLocator,Manufacturer,PartNumber,ConfiguredClockSpeed</code> 명령으로 같은 항목을 확인할 수 있습니다.</p>
+          </li>
+          <li>
+            <strong>판매처 증빙 확인</strong>
+            <p>발송 전 실측 테스트 사진을 보내주는지, 주문 후 호환 여부를 한 번 더 확인해 주는지 봅니다. 대산마켓은 주문 후 호환 확인, 발송 전 테스트 사진을 보내드리고, 혼자 끼우기 어려우면 유상 선택 1:1 전문가 원격 점검(5,500원)으로 도와드립니다.</p>
+          </li>
+        </ol>
+        <div class="note-box">
+          <strong>빠른 확인 명령 (윈도우 PowerShell):</strong>
+          <code>Get-CimInstance Win32_PhysicalMemory | Select DeviceLocator,Manufacturer,PartNumber,ConfiguredClockSpeed</code><br>
+          실행하면 슬롯 위치(DeviceLocator), 제조사(Manufacturer), 파트넘버(PartNumber), 동작 클럭(ConfiguredClockSpeed)이 표로 나옵니다.
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 2026년 주의사항 -->
+    <section class="section section-white" id="cautions" aria-labelledby="cautions-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">04 · 2026년 주의사항</p>
+          <h2 id="cautions-title">2026년에 실제로 조심해야 할 4가지</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-num" aria-hidden="true">01</div>
+            <div>
+              <h3>출처 불명 리마킹·재포장 모듈</h3>
+              <p>정품 모듈을 다른 라벨로 덮거나, 저렴한 무라벨 모듈에 정품 스티커를 다시 붙인 제품입니다. 스티커·기판 인쇄·칩 각인이 서로 다르면 리마킹을 의심하세요.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-num" aria-hidden="true">02</div>
+            <div>
+              <h3>서버용 ECC·REG(RDIMM) 혼동</h3>
+              <p>M393A…, HMA…R7… 같은 등록형 ECC(RDIMM·REG)는 일반 데스크탑 메인보드·CPU에서 동작하지 않는 경우가 많습니다. 일반 PC에는 데스크톱 UDIMM(M378A… 등)이나 노트북 SO-DIMM(M471A… 등)만 고르세요.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-num" aria-hidden="true">03</div>
+            <div>
+              <h3>“타사 기판 = 비품”은 오해</h3>
+              <p>커세어·G.SKILL·팀그룹 등은 삼성·SK하이닉스 칩에 자체 설계 PCB를 쓰는 정식 브랜드 정품입니다. 기판을 만든 회사와 칩을 만든 회사가 달라도 정품인 경우가 많습니다.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-num" aria-hidden="true">04</div>
+            <div>
+              <h3>램값이 오른 2026년, 차액 유인이 커졌습니다</h3>
+              <p>DDR4·DDR5 가격이 오른 시기에는 정품과 리마킹 모듈의 차액이 커져 위조·재포장 유인이 커집니다. “차액이 적다”는 2000년의 판단은 2026년에 맞지 않습니다.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SPD의 한계 -->
+    <section class="section" id="spd-limit" aria-labelledby="spd-limit-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">05 · SPD의 한계</p>
+          <h2 id="spd-limit-title">CPU-Z·HWiNFO의 SPD도 만능이 아닙니다</h2>
+        </div>
+        <article class="article-card prose">
+          <p>
+            CPU-Z의 <strong>SPD</strong> 탭이나 HWiNFO의 메모리 항목을 보면 모듈 제조사·파트넘버·제조 연도를 읽을 수 있어
+            정품 확인의 기본 수단으로 쓰입니다. 다만 <strong>DDR4 SPD의 제조사 블록(320~383바이트)은 SPD 자체 CRC 두 개가 덮지 않는 구간</strong>이라
+            파트넘버 문자열은 편집될 수 있습니다.
+          </p>
+          <div class="note-box warn">
+            <strong>그래서 이렇게 봅니다:</strong> SPD 확인은 기본으로 하되, SPD 하나만으로 정품을 단정하지 말고
+            스티커·기판 인쇄·칩 각인의 3중 대조와 판매처의 발송 전 테스트 증빙을 함께 확인하세요.
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. 대산마켓 3단계 안심 -->
+    <section class="section section-white" id="daesan" aria-labelledby="daesan-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">06 · 대산마켓에서 중고 램을 살 때</p>
+          <h2 id="daesan-title">대산마켓 3단계 안심 — 호환 확인 · 테스트 사진 · 유상 원격 점검</h2>
+        </div>
+        <div class="info-grid">
+          <article class="card">
+            <h3>① 주문 후 호환 확인</h3>
+            <ul class="fact-list">
+              <li>주문 후 발송 전, 사용 중인 PC·노트북 모델과 메모리 규격이 맞는지 문자로 한 번 더 확인해 드립니다.</li>
+              <li>호환이 안 될 부품은 보내지 않습니다.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>② 발송 전 테스트 사진</h3>
+            <ul class="fact-list">
+              <li>출고 전 실제로 장착해 인식과 작동을 확인한 <strong>중고 메모리 테스트 사진</strong>을 보내 드립니다.</li>
+              <li>받아 보기 전에 어떤 상태인지 미리 확인할 수 있습니다.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>③ 유상 선택 1:1 전문가 원격 점검 (5,500원)</h3>
+            <ul class="fact-list">
+              <li>장착 후 인식·설정이 막히면 유상 선택 서비스로 도와드립니다.</li>
+              <li>구매 전 호환 확인은 카카오톡 <strong>daesansvc</strong>로 안내해 드립니다.</li>
+            </ul>
+          </article>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://smartstore.naver.com/dsanict1202/products/12552835359" target="_blank" rel="noopener" data-store-link="product:ddr3_8gb">DDR3 8G 실시간 가격 확인</a>
+          <a class="btn btn-primary" href="https://smartstore.naver.com/dsanict1202/products/13905892090" target="_blank" rel="noopener" data-store-link="product:ddr4_8gb_2133p">DDR4 8G 2133P 실시간 가격 확인</a>
+          <a class="btn btn-primary" href="https://smartstore.naver.com/dsanict1202/products/12867185518" target="_blank" rel="noopener" data-store-link="product:ddr4_8gb_2666v">DDR4 8G 2666V 실시간 가격 확인</a>
+          <a class="btn btn-outline" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" data-store-link="store">DDR4 16G 등 전체 상품 보기</a>
+        </div>
+        <p class="table-note">
+          ※ 가격·재고는 수시로 변동되므로 이 페이지에는 판매가를 적지 않았습니다. 실시간 판매가는 네이버 스마트스토어 상품 페이지에서 확인해 주세요.
+        </p>
+      </div>
+    </section>
+
+    <!-- 7. FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">FAQ · 자주 묻는 질문</p>
+          <h2 id="faq-title">정품 램·중고 램 구별 자주 묻는 질문</h2>
+        </div>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3><span class="q" aria-hidden="true">Q</span>정품 램은 스티커만 보면 알 수 있나요?</h3>
+            <p>아니요. 2000년 기사에 나오는 “스티커 있으면 정품”이라는 구별법은 2026년에는 통하지 않습니다. 스티커는 누구나 출력해 붙일 수 있고, 정품 모듈을 다른 라벨로 덮는 리라벨이 가장 흔한 위조 유형입니다. 스티커·기판 인쇄·칩 각인의 파트넘버가 같은지 3중으로 대조하세요.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q" aria-hidden="true">Q</span>삼성 DDR4 정품 파트넘버는 어떻게 구분하나요?</h3>
+            <p>삼성 DDR4 기준으로 데스크톱 UDIMM은 M378A…, 노트북 SO-DIMM은 M471A…, 서버 RDIMM(REG ECC)은 M393A… 접두어를 씁니다. SK하이닉스는 데스크톱 HMA…U6…, 노트북 HMA…S6…, 서버 RDIMM HMA…R7… 형식입니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q" aria-hidden="true">Q</span>서버용 램(RDIMM·ECC)을 일반 데스크탑에 꽂아도 되나요?</h3>
+            <p>대부분 그렇지 않습니다. M393A…, HMA…R7… 같은 등록형 ECC(RDIMM·REG)는 일반 데스크탑 메인보드·CPU에서 동작하지 않는 경우가 많습니다. 일반 PC에는 데스크톱 UDIMM(M378A… 등)이나 노트북 SO-DIMM(M471A… 등)을 고르세요.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q" aria-hidden="true">Q</span>커세어·지스킬·팀그룹 램은 비품인가요?</h3>
+            <p>아닙니다. 이들은 삼성·SK하이닉스 칩에 자체 설계 PCB를 쓰는 정식 브랜드 정품입니다. “타사 기판=비품”이라는 말은 2000년 국내 유통 관행에서 나온 표현이고, 2026년에 실제로 조심할 것은 리마킹·재포장·출처 불명 모듈입니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q" aria-hidden="true">Q</span>CPU-Z나 HWiNFO의 SPD 화면만 보면 정품인지 확정할 수 있나요?</h3>
+            <p>SPD에서 모듈 제조사·파트넘버·제조 연도를 볼 수 있지만, DDR4 SPD의 제조사 블록(320~383바이트)은 SPD CRC가 덮지 않아 파트넘버 문자열이 편집될 수 있습니다. SPD는 기본 확인 수단이고, 스티커·기판 인쇄·칩 각인과 판매처 증빙을 함께 봐야 합니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q" aria-hidden="true">Q</span>SPD가 아닌 다른 확인 방법이 있나요?</h3>
+            <p>스티커·기판 인쇄·칩 각인의 파트넘버 3중 대조, 윈도우 PowerShell의 Get-CimInstance Win32_PhysicalMemory | Select DeviceLocator,Manufacturer,PartNumber,ConfiguredClockSpeed 명령, 판매처의 발송 전 테스트 사진·호환 확인 증빙이 있습니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q" aria-hidden="true">Q</span>2026년에 램값이 비싸진 이유는 무엇인가요?</h3>
+            <p>2026년 10월 DDR4 8Gb 고정거래가가 27.5달러로 조사 시작(2016년) 이후 최고치를 기록했고, 32GB DDR4 키트 가격은 2020년 94.99달러에서 2026년 198달러로 올랐다는 보도가 있습니다. 공급 감소로 리마킹·재포장 유인이 커진 시기이므로 정품 증빙을 확인하는 것이 좋습니다. 대산마켓의 판매가는 수시로 변동되므로 상품 페이지에서 확인하세요.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="q" aria-hidden="true">Q</span>중고 램을 살 때는 어떤 증빙을 확인해야 하나요?</h3>
+            <p>판매처가 발송 전에 실제 장착·작동 테스트 사진을 보내주는지, 주문 후 호환 여부를 확인해 주는지 확인하세요. 대산마켓은 주문 후 호환 확인, 발송 전 테스트 사진, 유상 선택 1:1 전문가 원격 점검(5,500원)으로 도와드립니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. 참고 자료 -->
+    <section class="section section-white" id="sources" aria-labelledby="sources-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">SOURCES · 참고 자료</p>
+          <h2 id="sources-title">이 가이드에서 확인한 자료</h2>
+        </div>
+        <ul class="post-list">
+          <li><a href="https://m.kbench.com/?q=node/2845" target="_blank" rel="noopener nofollow">케이벤치 “[FAQ] 정품 램과 비품 램 구별법”</a><span class="post-desc">윤상원 기자, 2000-02-11 — 2000년 기사 원문</span></li>
+          <li><a href="https://news.skhynix.co.kr/separation-from-hyundai-group/" target="_blank" rel="noopener nofollow">SK하이닉스 뉴스룸 “하이닉스반도체, 현대그룹서 계열분리 확정”</a><span class="post-desc">2001-08-01</span></li>
+          <li><a href="https://www.yna.co.kr/view/AKR20120214145000003" target="_blank" rel="noopener nofollow">연합뉴스 “하이닉스반도체 매각 일지”</a><span class="post-desc">2012-02-14</span></li>
+          <li><a href="https://ram-index.net/en-us/guides/buying-used-ram-on-ebay/" target="_blank" rel="noopener nofollow">ram-index “Buying used RAM: what's safe, and how to prove it”</a><span class="post-desc">2026-12 갱신 — 라벨·SPD·실리콘 3중 대조, 리라벨/리마킹 구분, 파트넘버 해설</span></li>
+          <li><a href="https://biz.chosun.com/it-science/ict/2026/10/30/RGLJVNACRVGHZI4DTQK4XLDEYU/" target="_blank" rel="noopener nofollow">조선비즈 “10월 D램 가격 또 역대 최고”</a><span class="post-desc">2026-10-30 — DDR4 8Gb 27.5달러</span></li>
+          <li><a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=712130" target="_blank" rel="noopener nofollow">디지털투데이 “DDR4부터 DDR5까지 줄줄이 폭등”</a><span class="post-desc">2026-11-03 — 32GB DDR4 키트 가격, ECC 서버 메모리 호환 주의</span></li>
+          <li><a href="https://zdnet.co.kr/view/?no=20260824160740" target="_blank" rel="noopener nofollow">ZDNet korea “DDR5 이어 DDR4도 오른다”</a><span class="post-desc">2026-08-24</span></li>
+          <li><a href="https://nemixram.com/pages/samsung-memory" target="_blank" rel="noopener nofollow">NEMIX RAM “Samsung Memory Part Number Guide”</a><span class="post-desc">삼성 메모리 모듈 타입 접두어 표</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h3>대산마켓 · 대산C&amp;C</h3>
+          <p>안양·군포·의왕·북수원 기반 컴퓨터 메모리·SSD·HDD 전문 온라인 스토어입니다. 출고 전 호환성 체크 문자와 발송 전 작동 테스트 사진을 보내 드립니다.</p>
+          <p>카카오톡 상담 ID: <strong style="color:#fff;">daesansvc</strong></p>
+        </div>
+        <div>
+          <h3>바로가기</h3>
+          <ul>
+            <li><a href="../index.html">대산마켓 공식 안내</a></li>
+            <li><a href="ddr3-8gb.html">DDR3 8G 구매·호환 가이드</a></li>
+            <li><a href="ddr4-upgrade.html">DDR4 업그레이드 가이드</a></li>
+            <li><a href="laptop-hdd-ssd.html">노트북 HDD·SSD 교체 가이드</a></li>
+            <li><a href="genuine-ram-check.html">정품 램·중고 램 구별법 2026</a></li>
+            <li><a href="../about.html">대산마켓 소개 · 공식 채널</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>공식 채널</h3>
+          <ul>
+            <li><a href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" data-store-link="store">네이버 스마트스토어 대산마켓</a></li>
+            <li><a href="https://store.kakao.com/daesan1202" target="_blank" rel="noopener" data-store-link="social:talkstore">카카오톡 스토어 대산마켓</a></li>
+            <li><a href="https://clip.naver.com/@pc_upgrade_ds" target="_blank" rel="noopener" data-store-link="social:naver_clip">네이버 클립 @pc_upgrade_ds</a></li>
+            <li><a href="https://dsanict1202.tistory.com" target="_blank" rel="noopener" data-store-link="blog">대산C&amp;C 공식 블로그</a></li>
+            <li><a href="https://ssunglass.tistory.com" target="_blank" rel="noopener" data-store-link="buyback">대산C&amp;C 매입 블로그</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 대산C&amp;C · 대산마켓. 가격·재고는 수시로 변동되며, 실제 판매 조건은 네이버 스마트스토어 상품 페이지가 우선합니다.</p>
+        <p>대산마켓(대산C&amp;C)은 충남 서산 ‘대산마켓’·서울 대치동 ‘대산마트’ 등 동명의 식료품·동네 마트와 무관합니다.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="../store-links.js" defer></script>
+</body>
+</html>
