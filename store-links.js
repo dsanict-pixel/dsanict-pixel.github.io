@@ -3,7 +3,7 @@
  *   data-store-link="..." 속성이 있는 링크만 store-links.json 값으로 덮어씁니다.
  * - 쇼핑몰을 카페24·자사몰 등으로 옮길 때 store-links.json만 수정하면 됩니다.
  * - 지원 키:
- *     store / store_mobile / blog / buyback
+ *     store / store_mobile / blog / buyback / talkstore / naver_clip
  *     product:<products 키>   예) product:ddr3_8gb
  *     social:<social 키>      예) social:youtube_main
  */
@@ -21,6 +21,8 @@
     if (key === 'store_mobile') return cfg.primary_store_mobile_url || cfg.primary_store_url || '';
     if (key === 'blog') return cfg.fallback_blog_url || '';
     if (key === 'buyback') return cfg.purchase_blog_url || '';
+    if (key === 'talkstore') return cfg.talkstore_url || (cfg.social && cfg.social.talkstore) || '';
+    if (key === 'naver_clip') return cfg.naver_clip_url || (cfg.social && cfg.social.naver_clip) || '';
     var idx = key.indexOf(':');
     if (idx > 0) {
       var group = key.slice(0, idx);

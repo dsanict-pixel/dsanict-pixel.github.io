@@ -18,7 +18,7 @@
 
 - `index.html` — 메인 안내 페이지
 - `about.html` — 대산마켓(대산C&C) 소개·공식 채널·동명 업체 구분
-- `guides/ddr3-8gb.html`, `guides/ddr4-upgrade.html`, `guides/laptop-hdd-ssd.html` — 질문별 가이드
+- `guides/ddr3-8gb.html`, `guides/ddr4-upgrade.html`, `guides/laptop-hdd-ssd.html`, `guides/genuine-ram-check.html` — 질문별 가이드(정품 램 구별법 포함)
 - `store-links.json` + `store-links.js` — 쇼핑몰 주소 단일 설정 파일과 일괄 교체 스크립트
 - `site.css` — 가이드·소개 페이지 공용 스타일 (index.html의 디자인 토큰과 동일)
 - `llms.txt` — AI 검색·요약기용 사이트 요약

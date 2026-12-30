@@ -34,69 +34,103 @@
 
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": ["Organization", "OnlineStore"],
-        "@id": "https://dsanict-pixel.github.io/#organization",
-        "name": "대산마켓",
-        "alternateName": ["대산C&C", "대산마켓 (대산C&C)", "대산씨앤씨"],
-        "url": "https://dsanict-pixel.github.io/",
-        "description": "대산마켓(대산C&C)은 안양·군포·의왕·북수원 기반 컴퓨터 메모리·SSD·HDD 전문 온라인 스토어입니다. 삼성 DDR3·DDR4 데스크탑/노트북 메모리와 중고 HDD·SSD를 판매하며, 출고 전 호환성 체크 문자와 작동 테스트 사진을 보내 드리고 유료 1:1 전문가 원격 점검·상담을 제공합니다.",
-        "image": "https://dsanict-pixel.github.io/og-image.png",
-        "sameAs": [
-          "https://dsanict1202.tistory.com",
-          "https://ssunglass.tistory.com",
-          "https://smartstore.naver.com/dsanict1202",
-          "https://m.smartstore.naver.com/dsanict1202",
-          "https://www.youtube.com/@DS_ThinkBlend",
-          "https://www.youtube.com/@geeksstudio-o1n",
-          "https://www.instagram.com/daesansvc/"
-        ],
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressRegion": "경기도"
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "OnlineStore"
+      ],
+      "@id": "https://dsanict-pixel.github.io/#organization",
+      "name": "대산마켓",
+      "alternateName": [
+        "대산C&C",
+        "대산마켓 (대산C&C)",
+        "대산씨앤씨"
+      ],
+      "url": "https://dsanict-pixel.github.io/",
+      "description": "대산마켓(대산C&C)은 안양·군포·의왕·북수원 기반 컴퓨터 메모리·SSD·HDD 전문 온라인 스토어입니다. 삼성 컴퓨터메모리카드 DDR3 8G·DDR4 8G·DDR4 16G와 노트북 램(DDR4 SO-DIMM), 중고 HDD·SSD를 판매하며, 출고 전 호환성 체크 문자와 발송 전 작동 테스트 사진을 보내 드리고, 유상 선택 1:1 전문가 원격 점검(5,500원)을 운영합니다.",
+      "image": "https://dsanict-pixel.github.io/og-image.png",
+      "sameAs": [
+        "https://dsanict1202.tistory.com",
+        "https://ssunglass.tistory.com",
+        "https://smartstore.naver.com/dsanict1202",
+        "https://m.smartstore.naver.com/dsanict1202",
+        "https://www.youtube.com/@DS_ThinkBlend",
+        "https://www.youtube.com/@geeksstudio-o1n",
+        "https://www.instagram.com/daesansvc/",
+        "https://store.kakao.com/daesan1202",
+        "https://clip.naver.com/@pc_upgrade_ds"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KR",
+        "addressRegion": "경기도"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "대한민국"
         },
-        "areaServed": [
-          { "@type": "Country", "name": "대한민국" },
-          { "@type": "AdministrativeArea", "name": "안양·군포·의왕·북수원" }
-        ],
-        "knowsAbout": [
-          "컴퓨터 메모리(DDR3·DDR4)",
-          "노트북 램(SO-DIMM)",
-          "중고 HDD·SSD",
-          "컴퓨터 호환성 확인",
-          "고장 난 컴퓨터·노트북·모니터 매입"
-        ],
-        "contactPoint": [
-          {
-            "@type": "ContactPoint",
-            "contactType": "customer service",
-            "availableLanguage": "ko",
-            "description": "카카오톡 ID daesansvc (구매 전 호환 상담·주문 문의·매입 문의)"
-          }
-        ]
+        {
+          "@type": "AdministrativeArea",
+          "name": "안양·군포·의왕·북수원"
+        }
+      ],
+      "knowsAbout": [
+        "컴퓨터메모리카드(DDR3 8G·DDR4 8G·DDR4 16G)",
+        "노트북 램(SO-DIMM, 램 8기가·16기가)",
+        "정품 램 구별법(파트넘버·SPD)",
+        "중고 램 호환 확인",
+        "중고 메모리 테스트 사진",
+        "중고 HDD·SSD",
+        "리퍼노트북 업그레이드",
+        "고장 난 컴퓨터·노트북·모니터 매입"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "availableLanguage": "ko",
+          "description": "카카오톡 ID daesansvc (구매 전 호환 상담·주문 문의·매입 문의)"
+        }
+      ]
+    },
+    {
+      "@type": "AboutPage",
+      "@id": "https://dsanict-pixel.github.io/about.html#webpage",
+      "url": "https://dsanict-pixel.github.io/about.html",
+      "name": "대산마켓(대산C&C) 소개 · 공식 채널 모음",
+      "inLanguage": "ko-KR",
+      "isPartOf": {
+        "@id": "https://dsanict-pixel.github.io/#website"
       },
-      {
-        "@type": "AboutPage",
-        "@id": "https://dsanict-pixel.github.io/about.html#webpage",
-        "url": "https://dsanict-pixel.github.io/about.html",
-        "name": "대산마켓(대산C&C) 소개 · 공식 채널 모음",
-        "inLanguage": "ko-KR",
-        "isPartOf": { "@id": "https://dsanict-pixel.github.io/#website" },
-        "about": { "@id": "https://dsanict-pixel.github.io/#organization" },
-        "mainEntity": { "@id": "https://dsanict-pixel.github.io/#organization" }
+      "about": {
+        "@id": "https://dsanict-pixel.github.io/#organization"
       },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "대산마켓 공식 안내", "item": "https://dsanict-pixel.github.io/" },
-          { "@type": "ListItem", "position": 2, "name": "대산마켓 소개", "item": "https://dsanict-pixel.github.io/about.html" }
-        ]
+      "mainEntity": {
+        "@id": "https://dsanict-pixel.github.io/#organization"
       }
-    ]
-  }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "대산마켓 공식 안내",
+          "item": "https://dsanict-pixel.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "대산마켓 소개",
+          "item": "https://dsanict-pixel.github.io/about.html"
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -150,8 +184,8 @@
           <p>
             관공서·기업체 PC를 오래 관리해 온 경험을 바탕으로, 컴퓨터에 익숙하지 않은 분들도
             안심하고 부품을 고를 수 있도록 <strong>구매 전 호환 상담</strong>,
-            <strong>출고 전 호환성 체크 문자</strong>, <strong>발송 전 작동 테스트 사진 100% 전송</strong>,
-            <strong>유료 1:1 전문가 원격 점검·상담</strong>을 제공합니다.
+            <strong>출고 전 호환성 체크 문자</strong>, <strong>발송 전 작동 테스트 사진 전송</strong>,
+            <strong>유상 선택 1:1 전문가 원격 점검·상담(5,500원)</strong>을 제공합니다.
           </p>
           <p>
             또한 안양·의왕·군포·북수원 지역에서 고장 난 컴퓨터·노트북·모니터와
@@ -197,8 +231,8 @@
             <h3>상담 · 서비스</h3>
             <ul class="fact-list">
               <li><span>카카오톡 상담 ID: <strong>daesansvc</strong></span></li>
-              <li><span>구매 전 호환 상담 무료 · 구매 후 <strong>유료 1:1 전문가 원격점검</strong></span></li>
-              <li><span>출고 전 호환성 체크 문자 · 발송 전 작동 테스트 사진 100%</span></li>
+              <li><span>구매 전 호환 확인: 카카오톡 daesansvc · 구매 후 <strong>유상 선택 1:1 전문가 원격점검(5,500원)</strong></span></li>
+              <li><span>출고 전 호환성 체크 문자 · 발송 전 작동 테스트 사진 전송</span></li>
               <li><span>매입 지역: 안양·의왕·군포·북수원 (기업·공공기관 불용 장비 포함)</span></li>
             </ul>
           </article>
@@ -220,6 +254,18 @@
             <h3>네이버 스마트스토어 대산마켓</h3>
             <p>실시간 판매가·재고 확인 및 구매</p>
             <a class="ch-link" href="https://smartstore.naver.com/dsanict1202" target="_blank" rel="noopener" data-store-link="store">smartstore.naver.com/dsanict1202 →</a>
+          </article>
+          <article class="channel-card">
+            <span class="ch-label">TALK STORE</span>
+            <h3>카카오톡 스토어 대산마켓</h3>
+            <p>중고 컴퓨터 메모리(램) 전용 판매 채널</p>
+            <a class="ch-link" href="https://store.kakao.com/daesan1202" target="_blank" rel="noopener" data-store-link="social:talkstore">store.kakao.com/daesan1202 →</a>
+          </article>
+          <article class="channel-card">
+            <span class="ch-label">NAVER CLIP</span>
+            <h3>네이버 클립 @pc_upgrade_ds</h3>
+            <p>컴퓨터 메모리·업그레이드 짧은 영상</p>
+            <a class="ch-link" href="https://clip.naver.com/@pc_upgrade_ds" target="_blank" rel="noopener" data-store-link="social:naver_clip">clip.naver.com/@pc_upgrade_ds →</a>
           </article>
           <article class="channel-card">
             <span class="ch-label">BLOG</span>
@@ -251,6 +297,13 @@
             <p>릴스·짧은 영상</p>
             <a class="ch-link" href="https://www.instagram.com/daesansvc/" target="_blank" rel="noopener" data-store-link="social:instagram">instagram.com/daesansvc →</a>
           </article>
+        </div>
+        <div class="note-box" style="margin-top:18px;">
+          <strong>질문별 가이드:</strong>
+          <a href="guides/ddr3-8gb.html">DDR3 8G 구매·호환 가이드</a> ·
+          <a href="guides/ddr4-upgrade.html">DDR4 16G·8G 업그레이드 가이드</a> ·
+          <a href="guides/laptop-hdd-ssd.html">노트북 HDD·SSD 교체 가이드</a> ·
+          <a href="guides/genuine-ram-check.html">정품 램·중고 램 구별법 2026</a>
         </div>
       </div>
     </section>
@@ -305,6 +358,7 @@
             <li><a href="guides/ddr3-8gb.html">DDR3 8GB 구매 가이드</a></li>
             <li><a href="guides/ddr4-upgrade.html">DDR4 업그레이드 가이드</a></li>
             <li><a href="guides/laptop-hdd-ssd.html">노트북 HDD·SSD 교체 가이드</a></li>
+            <li><a href="guides/genuine-ram-check.html">정품 램·중고 램 구별법 2026</a></li>
             <li><a href="about.html">대산마켓 소개 · 공식 채널</a></li>
           </ul>
         </div>
@@ -317,6 +371,8 @@
             <li><a href="https://www.youtube.com/@DS_ThinkBlend" target="_blank" rel="noopener" data-store-link="social:youtube_main">유튜브 생각의융합</a></li>
             <li><a href="https://www.youtube.com/@geeksstudio-o1n" target="_blank" rel="noopener" data-store-link="social:youtube_studio">유튜브 Geeks Studio</a></li>
             <li><a href="https://www.instagram.com/daesansvc/" target="_blank" rel="noopener" data-store-link="social:instagram">인스타그램 @daesansvc</a></li>
+            <li><a href="https://store.kakao.com/daesan1202" target="_blank" rel="noopener" data-store-link="social:talkstore">카카오톡 스토어 대산마켓</a></li>
+            <li><a href="https://clip.naver.com/@pc_upgrade_ds" target="_blank" rel="noopener" data-store-link="social:naver_clip">네이버 클립 @pc_upgrade_ds</a></li>
           </ul>
         </div>
       </div>

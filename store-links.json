@@ -1,9 +1,11 @@
 {
-  "_comment": "대산마켓(대산C&C) 공식 안내 페이지 링크 단일 설정 파일. 쇼핑몰(스마트스토어 → 카페24·자사몰 등)을 옮길 때 이 파일의 URL만 바꾸면 모든 페이지의 버튼 주소(data-store-link)가 일괄 변경됩니다.",
-  "updated": "2026-12-23",
+  "_comment": "대산마켓(대산C&C) 공식 안내 페이지 링크 단일 설정 파일. 쇼핑몰(스마트스토어 → 카페24·자사몰 등)을 옮길 때 이 파일의 URL만 바꾸면 모든 페이지의 버튼 주소(data-store-link)가 일괄 변경됩니다. 톡스토어(talkstore)·네이버 클립(naver_clip) 주소도 이 파일에서 관리합니다.",
+  "updated": "2026-12-31",
   "primary_store_name": "네이버 스마트스토어 대산마켓",
   "primary_store_url": "https://smartstore.naver.com/dsanict1202",
   "primary_store_mobile_url": "https://m.smartstore.naver.com/dsanict1202",
+  "talkstore_url": "https://store.kakao.com/daesan1202",
+  "naver_clip_url": "https://clip.naver.com/@pc_upgrade_ds",
   "fallback_blog_url": "https://dsanict1202.tistory.com",
   "purchase_blog_url": "https://ssunglass.tistory.com",
   "contact": {
@@ -58,6 +60,8 @@
     "tistory_buyback": "https://ssunglass.tistory.com",
     "youtube_main": "https://www.youtube.com/@DS_ThinkBlend",
     "youtube_studio": "https://www.youtube.com/@geeksstudio-o1n",
-    "instagram": "https://www.instagram.com/daesansvc"
+    "instagram": "https://www.instagram.com/daesansvc",
+    "talkstore": "https://store.kakao.com/daesan1202",
+    "naver_clip": "https://clip.naver.com/@pc_upgrade_ds"
   }
 }
