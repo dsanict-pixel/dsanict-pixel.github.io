@@ -25,3 +25,7 @@
 - `sitemap.xml`, `robots.txt` — 검색엔진·AI 크롤러용
 - `google46b194b758b89800.html` — Google Search Console 소유권 확인 파일 (삭제 금지)
 - `95b5462616e7f79c0bf2a3fda764d78f.txt` — Bing IndexNow 키 파일
+
+## 갱신 기록
+
+- 2026-12-31: SEO·AI 검색 강화 — 송곳 키워드(컴퓨터메모리카드·DDR4 16G·DDR4 8G·DDR3 8G·램16기가·램8기가·리퍼노트북·중고 램 호환 확인·중고 메모리 테스트 사진) 반영, `guides/genuine-ram-check.html` 신규(정품 램 구별법 2026), 한눈에 보는 결론·구매자 체크리스트·FAQPage JSON-LD 보강, `llms.txt` 개편, `sitemap.xml` 6개 URL, 톡스토어·네이버 클립 링크 추가
